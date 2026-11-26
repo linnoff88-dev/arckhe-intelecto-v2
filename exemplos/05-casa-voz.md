@@ -1,7 +1,7 @@
 # Meu assistente — lista de ingredientes (base: INTELECTO v2)
 
 > Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/inematds/intelecto-v2 (clonado em `~/intelecto-v2`).
-> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovação, cofre e caixa) e tem testes automáticos.
+> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovaçêo, cofre e caixa) e tem testes automáticos.
 > Leia `README.md` e `CLAUDE.md` do repositório antes de começar.
 
 ## Como usar este arquivo
@@ -14,11 +14,11 @@
 
 ---
 
-## Canais de Comunicação
+## Canais de Comunicaçêo
 
 Onde encaixa no v2: peça 1 · Canal (`intelecto/canais/` + subcomando novo em `cli.py`)
 
-### 1. Palavra de Ativação por Voz (`Voice Wake Word`)
+### 1. Palavra de Ativaçêo por Voz (`Voice Wake Word`)
 
 **O que faz**: Diga "hey claude" e sua IA escuta. Controle de voz sempre ativo como um alto-falante inteligente, mas privado.
 
@@ -64,7 +64,7 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ### 4. Controle de Caixas Sonos (`Sonos Speaker Control`)
 
-**O que faz**: Controle caixas Sonos: reprodução, volume, agrupamento e descoberta.
+**O que faz**: Controle caixas Sonos: reproduçêo, volume, agrupamento e descoberta.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada em `padrao()` de `ferramentas/basicas.py`)
 
@@ -84,7 +84,7 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ### 6. Controle do Player Spotify (`Spotify Player Control`)
 
-**O que faz**: Controle a reprodução do Spotify e pesquise músicas pelo seu assistente de IA.
+**O que faz**: Controle a reproduçêo do Spotify e pesquise músicas pelo seu assistente de IA.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada em `padrao()` de `ferramentas/basicas.py`)
 
@@ -92,7 +92,7 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-## Automação e Agendamento
+## Automaçêo e Agendamento
 
 Onde encaixa no v2: peça nova de agenda (`intelecto/agenda/`), ligada ao loop e com subcomando em `cli.py`
 
@@ -108,7 +108,7 @@ Onde encaixa no v2: peça nova de agenda (`intelecto/agenda/`), ligada ao loop e
 
 ### 2. Heartbeat (Verificações Periódicas) (`Heartbeat System`)
 
-**O que faz**: A IA acorda a cada 30 minutos para verificar se algo precisa de atenção. Proativa, não apenas reativa.
+**O que faz**: A IA acorda a cada 30 minutos para verificar se algo precisa de atençêo. Proativa, nêo apenas reativa.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça nova de agenda (`intelecto/agenda/`), ligada ao loop e com subcomando em `cli.py`
 
@@ -140,13 +140,13 @@ Onde encaixa no v2: peça 4 · Cérebro (`intelecto/provedores/`) ou peça 6 · 
 
 ---
 
-## Segurança e Proteção
+## Segurança e Proteçêo
 
 Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
-### 1. Gates de Aprovação de Execução (`Execution Approval Gates`)
+### 1. Gates de Aprovaçêo de Execuçêo (`Execution Approval Gates`)
 
-**O que faz**: A IA deve pedir sua permissão antes de executar certos comandos. Três níveis: somente leitura, supervisionado, autonomia total.
+**O que faz**: A IA deve pedir sua permissêo antes de executar certos comandos. Três níveis: somente leitura, supervisionado, autonomia total.
 
 **No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/aprovacao.py`: políticas perigosos / sempre / nunca; no terminal e por /sim /nao no Telegram. Só ajuste se precisar.
 
@@ -154,16 +154,16 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 ---
 
-## Regras para o agente (não pule)
+## Regras para o agente (nêo pule)
 
 1. Parta do código que existe. Antes de escrever, leia `README.md`, `CLAUDE.md` e a peça indicada no item.
 2. Um ingrediente por vez: implemente, escreva o teste em `tests/` e rode `python3 -m pytest -q`. Só siga com tudo verde.
 3. Sem dependência obrigatória nova. Se precisar de um pacote, deixe opcional (como o `cryptography` no cofre).
-4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovação. Ferramenta nova que executa algo passa pelo `Portao`.
+4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovaçêo. Ferramenta nova que executa algo passa pelo `Portao`.
 5. Token, chave e senha só no cofre: `python3 -m intelecto cofre guardar <nome>`. Nada de segredo no código nem no config.
 6. Testes nunca chamam API de verdade: use o `ServidorFalso` de `tests/conftest.py`.
 7. Mudou o jeito de usar? Atualize a tabela "O processo, do início ao fim" do README no mesmo commit.
-8. Diga "pronto" só com a saída dos testes na mão; o que não foi testado ao vivo, diga que não foi.
+8. Diga "pronto" só com a saída dos testes na mêo; o que nêo foi testado ao vivo, diga que nêo foi.
 
 ---
 

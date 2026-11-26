@@ -1,14 +1,14 @@
 """Tarefa longa em segundo plano: "pesquisa isso por 10 minutos" e a conversa continua.
 
-Cada tarefa é um arquivo JSON em <pasta>/<id>.json, gravado depois de CADA passo (gravação atômica).
+Cada tarefa é um arquivo JSON em <pasta>/<id>.json, gravado depois de CADA passo (gravaçêo atômica).
   - Caiu, reiniciou, desligou: reabre e continua do último passo salvo, nunca do zero.
   - Orçamento de minutos e de rodadas. Acabou o orçamento (ou você disse "chega, escreve"):
     o último passo é escrever o relatório com o que já tem. Parar nunca é perder o trabalho.
   - Sem cota no cérebro: a tarefa pausa 5 minutos e continua de onde parou.
-  - Interrompida 3 vezes no meio de um passo: falhou (não tenta para sempre).
+  - Interrompida 3 vezes no meio de um passo: falhou (nêo tenta para sempre).
   - Você manda recado no meio ("olha os preços em euro também"): o próximo passo recebe.
 
-Quem faz o trabalho de verdade são duas funções que você entrega (podem ser async):
+Quem faz o trabalho de verdade sêo duas funções que você entrega (podem ser async):
   passo(tarefa)    -> {"nota": "..."} | {"fim": True, "nota": ...} | {"sem_cota": True}
   escrever(tarefa) -> texto do relatório (Markdown)
 """
@@ -115,7 +115,7 @@ class Tarefas:
             raise KeyError(tid)
         if t["status"] in FINAIS or tid not in self.prontas():
             return t
-        if t["status"] == "rodando":           # a última execução morreu no meio de um passo
+        if t["status"] == "rodando":           # a última execuçêo morreu no meio de um passo
             t["aberturas"] += 1
             if t["aberturas"] >= MAX_ABERTURAS:
                 return self._mudar(tid, status="falhou", aberturas=t["aberturas"],

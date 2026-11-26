@@ -1,11 +1,11 @@
 """Cofre de segredos (token do Telegram, chave do OpenRouter) cifrado em disco.
 
 - Com o pacote `cryptography` instalado: Fernet (AES-128-CBC + HMAC-SHA256).
-- Sem ele: cifra da biblioteca padrão (PBKDF2 + fluxo HMAC-SHA256 + etiqueta HMAC).
-  Protege contra leitura casual e cópia do arquivo para outra máquina; NÃO é auditada
+- Sem ele: cifra da biblioteca padrêo (PBKDF2 + fluxo HMAC-SHA256 + etiqueta HMAC).
+  Protege contra leitura casual e cópia do arquivo para outra máquina; NêO é auditada
   como o Fernet. `intelecto verificar` mostra qual está em uso.
 A chave sai do id da máquina (/etc/machine-id ou IOPlatformUUID no macOS) + um sal local:
-o arquivo copiado para outro computador não abre.
+o arquivo copiado para outro computador nêo abre.
 """
 import base64
 import hashlib
@@ -89,11 +89,11 @@ class Cofre:
             try:
                 return Fernet(base64.urlsafe_b64encode(chave)).decrypt(token.encode()).decode()
             except InvalidToken as e:
-                raise ValueError("segredo não abre nesta máquina (ou foi alterado)") from e
+                raise ValueError("segredo nêo abre nesta máquina (ou foi alterado)") from e
         bruto = base64.urlsafe_b64decode(token[3:])
         nonce, etiqueta, cifrado = bruto[:16], bruto[16:48], bruto[48:]
         if not hmac.compare_digest(etiqueta, hmac.new(chave, nonce + cifrado, hashlib.sha256).digest()):
-            raise ValueError("segredo não abre nesta máquina (ou foi alterado)")
+            raise ValueError("segredo nêo abre nesta máquina (ou foi alterado)")
         fluxo = b""
         i = 0
         while len(fluxo) < len(cifrado):

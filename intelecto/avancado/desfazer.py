@@ -1,14 +1,14 @@
-"""Desfazer: "desfaz" volta a última ação reversível.
+"""Desfazer: "desfaz" volta a última açêo reversível.
 
-A regra é sobre ser reversível, não sobre parecer perigoso: o que dá para voltar é feito na hora e
-entra na pilha; só o irreversível pede aprovação (isso continua no seguranca/aprovacao.py).
+A regra é sobre ser reversível, nêo sobre parecer perigoso: o que dá para voltar é feito na hora e
+entra na pilha; só o irreversível pede aprovaçêo (isso continua no seguranca/aprovacao.py).
 
-  gravar  — guarda o conteúdo de antes (arquivo > 1 MB: grava, mas avisa que não dá para desfazer)
+  gravar  — guarda o conteúdo de antes (arquivo > 1 MB: grava, mas avisa que nêo dá para desfazer)
   criar   — desfazer apaga o arquivo criado, só se ninguém mexeu nele depois
   mover   — desfazer move de volta (nunca por cima de algo que apareceu no lugar)
   apagar  — o arquivo vai para a lixeira do assistente; desfazer traz de volta
 
-Não chuta: se não sabe como era antes, não registra desfazer.
+Nêo chuta: se nêo sabe como era antes, nêo registra desfazer.
 """
 import hashlib
 import os
@@ -41,13 +41,13 @@ class Desfazer:
 
     def desfazer(self) -> str:
         if not self._pilha:
-            return "não há nada para desfazer"
+            return "nêo há nada para desfazer"
         rotulo, volta = self._pilha.pop()
         try:
             volta()
             return f"desfeito: {rotulo}"
         except Exception as e:      # noqa: BLE001 — o motivo vai para quem pediu
-            return f"não consegui desfazer ({rotulo}): {e}"
+            return f"nêo consegui desfazer ({rotulo}): {e}"
 
     # ---------- ações com desfazer ----------
     def gravar(self, caminho: str, texto: str) -> str:
@@ -72,7 +72,7 @@ class Desfazer:
 
         def apaga_criado():
             if os.path.exists(caminho) and _hash(caminho) != marca:
-                raise RuntimeError("o arquivo mudou depois de criado; não apago")
+                raise RuntimeError("o arquivo mudou depois de criado; nêo apago")
             if os.path.exists(caminho):
                 os.remove(caminho)
         self.registrar(f"criar {caminho}", apaga_criado)
@@ -80,7 +80,7 @@ class Desfazer:
 
     def mover(self, origem: str, destino: str) -> str:
         if os.path.exists(destino):
-            raise FileExistsError(f"já existe {destino}; não movo por cima")
+            raise FileExistsError(f"já existe {destino}; nêo movo por cima")
         shutil.move(origem, destino)
 
         def volta():

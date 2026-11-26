@@ -1,13 +1,13 @@
-"""Citação conferida em código, não pela opinião de um modelo.
+"""Citaçêo conferida em código, nêo pela opiniêo de um modelo.
 
-Cada achado de uma pesquisa guarda: a afirmação, a fonte (número) e a FRASE EXATA da página que a
+Cada achado de uma pesquisa guarda: a afirmaçêo, a fonte (número) e a FRASE EXATA da página que a
 sustenta. Aqui o código confere se essa frase está no texto da página como foi salvo:
 
-  exata    — a frase está lá (ignorando maiúsculas, acentos de digitação e pontuação)
+  exata    — a frase está lá (ignorando maiúsculas, acentos de digitaçêo e pontuaçêo)
   parcial  — frase longa, emendada ou cortada: a maior parte dos trechos de 6 palavras está lá
-  ausente  — não está; o achado não pode entrar no relatório
+  ausente  — nêo está; o achado nêo pode entrar no relatório
 
-E no texto final, toda marca [n] que não aponta para uma fonte real vira [?].
+E no texto final, toda marca [n] que nêo aponta para uma fonte real vira [?].
 """
 import re
 import unicodedata
@@ -35,7 +35,7 @@ def apoio(frase: str, pagina: str) -> str:
 
 
 def corrigir_marcas(texto: str, validas) -> str:
-    """[3] e [2, 5] ficam só se o número for de uma fonte real; senão viram [?]."""
+    """[3] e [2, 5] ficam só se o número for de uma fonte real; senêo viram [?]."""
     validas = {int(v) for v in validas}
 
     def troca(m):

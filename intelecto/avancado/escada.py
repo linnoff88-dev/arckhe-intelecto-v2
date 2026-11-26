@@ -5,10 +5,10 @@ o erro é pago uma vez e o degrau descansa:
 
   sem cota (HTTP 429)                     5 min   — cota volta logo
   fora do ar (502/503/504, sem resposta)  30 min  — queda dura mais que uma nova tentativa
-  não existe para você (404/403)          6 h     — o modelo não está na sua conta e não vai estar daqui a 1 min
+  nêo existe para você (404/403)          6 h     — o modelo nêo está na sua conta e nêo vai estar daqui a 1 min
   outro erro                              1 min
 
-Se todos estão descansando, tenta o que acorda primeiro (melhor que não responder).
+Se todos estêo descansando, tenta o que acorda primeiro (melhor que nêo responder).
 A própria Escada é um Provedor: entra no lugar de qualquer cérebro sem mudar o resto.
 """
 import time

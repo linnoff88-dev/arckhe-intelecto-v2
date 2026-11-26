@@ -1,7 +1,7 @@
 # Meu assistente — lista de ingredientes (base: INTELECTO v2)
 
 > Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/inematds/intelecto-v2 (clonado em `~/intelecto-v2`).
-> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovação, cofre e caixa) e tem testes automáticos.
+> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovaçêo, cofre e caixa) e tem testes automáticos.
 > Leia `README.md` e `CLAUDE.md` do repositório antes de começar.
 
 ## Como usar este arquivo
@@ -20,7 +20,7 @@ Onde encaixa no v2: peça 3 · Identidade (`intelecto/identidade/` e `Contexto` 
 
 ### 1. Arquivo de Personalidade Soul.md (`Soul.md Personality File`)
 
-**O que faz**: Defina a personalidade, os valores e o estilo de comunicação da sua IA em um arquivo de texto simples. Como escrever uma ficha de personagem.
+**O que faz**: Defina a personalidade, os valores e o estilo de comunicaçêo da sua IA em um arquivo de texto simples. Como escrever uma ficha de personagem.
 
 **No INTELECTO v2**: ✅ já existe — `intelecto/identidade/SOUL.md` (+ AGENTS.md, USER.md e MEMORY.md), lidos em `agente/loop.py` (Contexto). Só ajuste se precisar.
 
@@ -28,11 +28,11 @@ Onde encaixa no v2: peça 3 · Identidade (`intelecto/identidade/` e `Contexto` 
 
 ---
 
-## Canais de Comunicação
+## Canais de Comunicaçêo
 
 Onde encaixa no v2: peça 1 · Canal (`intelecto/canais/` + subcomando novo em `cli.py`)
 
-### 1. Integração com WhatsApp (`WhatsApp Integration`)
+### 1. Integraçêo com WhatsApp (`WhatsApp Integration`)
 
 **O que faz**: Converse com sua IA pelo WhatsApp. Envie mensagens, imagens, notas de voz. O mais natural para uso empresarial diário.
 
@@ -58,7 +58,7 @@ Onde encaixa no v2: peça 5 · Memória (`intelecto/memoria/store.py` + ferramen
 
 ### 1. Base de Conhecimento em Documentos (`Document Knowledge Base`)
 
-**O que faz**: Faça upload de PDFs, planilhas, documentos. A IA pode pesquisar e analisá-los. O conhecimento da sua empresa ao alcance da mão.
+**O que faz**: Faça upload de PDFs, planilhas, documentos. A IA pode pesquisar e analisá-los. O conhecimento da sua empresa ao alcance da mêo.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 5 · Memória (`intelecto/memoria/store.py` + ferramentas de memória)
 
@@ -68,7 +68,7 @@ Onde encaixa no v2: peça 5 · Memória (`intelecto/memoria/store.py` + ferramen
 
 ### 2. Busca Híbrida Vetorial + por Palavras-Chave (`Hybrid Vector+Keyword Search`)
 
-**O que faz**: Combina "entender o que você quer dizer" (semântica) com "encontrar palavras exatas" (palavras-chave). O melhor dos dois mundos para recuperação.
+**O que faz**: Combina "entender o que você quer dizer" (semântica) com "encontrar palavras exatas" (palavras-chave). O melhor dos dois mundos para recuperaçêo.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 5 · Memória (`intelecto/memoria/store.py` + ferramentas de memória)
 
@@ -76,23 +76,23 @@ Onde encaixa no v2: peça 5 · Memória (`intelecto/memoria/store.py` + ferramen
 
 ---
 
-## Segurança e Proteção
+## Segurança e Proteçêo
 
 Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
-### 1. Defesa contra Injeção de Prompt (`Prompt Injection Defense`)
+### 1. Defesa contra Injeçêo de Prompt (`Prompt Injection Defense`)
 
-**O que faz**: Detecta e bloqueia tentativas de enganar sua IA com instruções ocultas em páginas web ou mensagens. Detecção de padrões em múltiplas camadas.
+**O que faz**: Detecta e bloqueia tentativas de enganar sua IA com instruções ocultas em páginas web ou mensagens. Detecçêo de padrões em múltiplas camadas.
 
-**No INTELECTO v2**: 🟡 parcial — regra no AGENTS.md (texto de terceiros é informação, não ordem) + trava e aprovação; não há filtro de entrada
+**No INTELECTO v2**: 🟡 parcial — regra no AGENTS.md (texto de terceiros é informaçêo, nêo ordem) + trava e aprovaçêo; nêo há filtro de entrada
 
 **Quem já implementa (para estudar)**: IronClaw, Hermes (https://github.com/NousResearch/hermes-agent), ClaudeClaw (https://github.com/earlyaidopters/claudeclaw-os)
 
 ---
 
-### 2. Detecção de Vazamento de Segredos (`Secret Leak Detection`)
+### 2. Detecçêo de Vazamento de Segredos (`Secret Leak Detection`)
 
-**O que faz**: Verifica as saídas das ferramentas antes de chegarem à IA para garantir que suas chaves de API e senhas não sejam expostas acidentalmente.
+**O que faz**: Verifica as saídas das ferramentas antes de chegarem à IA para garantir que suas chaves de API e senhas nêo sejam expostas acidentalmente.
 
 **No INTELECTO v2**: ➕ a acrescentar — peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
@@ -114,13 +114,13 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-## Automação e Agendamento
+## Automaçêo e Agendamento
 
 Onde encaixa no v2: peça nova de agenda (`intelecto/agenda/`), ligada ao loop e com subcomando em `cli.py`
 
 ### 1. Gatilhos via Webhook (`Webhook Triggers`)
 
-**O que faz**: Serviços externos (Zapier, n8n, Shopify) podem acionar sua IA via URL. Conecta-se a qualquer ecossistema de automação.
+**O que faz**: Serviços externos (Zapier, n8n, Shopify) podem acionar sua IA via URL. Conecta-se a qualquer ecossistema de automaçêo.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça nova de agenda (`intelecto/agenda/`), ligada ao loop e com subcomando em `cli.py`
 
@@ -136,7 +136,7 @@ Onde encaixa no v2: peça 4 · Cérebro (`intelecto/provedores/`) ou peça 6 · 
 
 **O que faz**: Acesse Claude, GPT-4, Gemini, Mistral, DeepSeek, Llama e mais de 100 modelos com uma única chave de API. Troque de modelo sem mudar o código. Ideal como provider principal com Ollama como fallback local.
 
-**No INTELECTO v2**: ✅ já existe — `intelecto/provedores/openrouter.py` (testado contra servidor falso; não ao vivo). Só ajuste se precisar.
+**No INTELECTO v2**: ✅ já existe — `intelecto/provedores/openrouter.py` (testado contra servidor falso; nêo ao vivo). Só ajuste se precisar.
 
 **Quem já implementa (para estudar)**: OpenRouter, INTELECTO, NanoBot (https://github.com/HKUDS/nanobot), Hermes (https://github.com/NousResearch/hermes-agent), ClaudeClaw (https://github.com/earlyaidopters/claudeclaw-os)
 
@@ -156,7 +156,7 @@ Onde encaixa no v2: peça 4 · Cérebro (`intelecto/provedores/`) ou peça 6 · 
 
 Onde encaixa no v2: peça 2 · Loop (`intelecto/agente/loop.py`) e a montagem (`intelecto/montagem.py`)
 
-### 1. Trace de Requisição (6 hops) (`Request Trace (6 hops)`)
+### 1. Trace de Requisiçêo (6 hops) (`Request Trace (6 hops)`)
 
 **O que faz**: HERMES_TRACE=1 expõe o caminho end-to-end (webhook -> gateway -> memory FTS5 -> LLM -> tool exec -> resposta+write) com latências P50/P95/P99.
 
@@ -166,16 +166,16 @@ Onde encaixa no v2: peça 2 · Loop (`intelecto/agente/loop.py`) e a montagem (`
 
 ---
 
-## Regras para o agente (não pule)
+## Regras para o agente (nêo pule)
 
 1. Parta do código que existe. Antes de escrever, leia `README.md`, `CLAUDE.md` e a peça indicada no item.
 2. Um ingrediente por vez: implemente, escreva o teste em `tests/` e rode `python3 -m pytest -q`. Só siga com tudo verde.
 3. Sem dependência obrigatória nova. Se precisar de um pacote, deixe opcional (como o `cryptography` no cofre).
-4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovação. Ferramenta nova que executa algo passa pelo `Portao`.
+4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovaçêo. Ferramenta nova que executa algo passa pelo `Portao`.
 5. Token, chave e senha só no cofre: `python3 -m intelecto cofre guardar <nome>`. Nada de segredo no código nem no config.
 6. Testes nunca chamam API de verdade: use o `ServidorFalso` de `tests/conftest.py`.
 7. Mudou o jeito de usar? Atualize a tabela "O processo, do início ao fim" do README no mesmo commit.
-8. Diga "pronto" só com a saída dos testes na mão; o que não foi testado ao vivo, diga que não foi.
+8. Diga "pronto" só com a saída dos testes na mêo; o que nêo foi testado ao vivo, diga que nêo foi.
 
 ---
 

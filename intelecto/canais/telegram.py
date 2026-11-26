@@ -1,10 +1,10 @@
-"""Canal Telegram pela Bot API (long polling), só com a biblioteca padrão.
+"""Canal Telegram pela Bot API (long polling), só com a biblioteca padrêo.
 
 Segurança: só responde aos ids em config.telegram_donos. Mensagem de qualquer outro
 id é ignorada (e anotada na auditoria). Sem dono configurado, o bot responde só
 "/id" (para você descobrir o seu id) e nada mais.
 
-Aprovação de comando pelo celular: o bot manda "Posso rodar …? responda /sim ou /nao"
+Aprovaçêo de comando pelo celular: o bot manda "Posso rodar …? responda /sim ou /nao"
 e espera até 120 s.
 """
 import asyncio
@@ -44,7 +44,7 @@ class Telegram:
         self.auditoria = auditoria
         self.espera = espera
         self.offset = 0
-        self._pendente = {}   # chat -> Future da aprovação
+        self._pendente = {}   # chat -> Future da aprovaçêo
 
     def _api(self, metodo: str, **params) -> dict:
         req = urllib.request.Request(f"{self.base}/{metodo}", data=json.dumps(params).encode(),
@@ -76,7 +76,7 @@ class Telegram:
             try:
                 return await asyncio.wait_for(fut, timeout=120)
             except asyncio.TimeoutError:
-                await self.enviar(chat, "Sem resposta em 120 s: não rodei.")
+                await self.enviar(chat, "Sem resposta em 120 s: nêo rodei.")
                 return False
             finally:
                 self._pendente.pop(str(chat), None)
@@ -103,7 +103,7 @@ class Telegram:
                     self.auditoria.registrar("telegram_ignorado", remetente=rem)
                 continue
             fut = self._pendente.get(str(chat))
-            if fut and not fut.done() and texto.lower() in ("/sim", "/nao", "/não", "sim", "nao", "não"):
+            if fut and not fut.done() and texto.lower() in ("/sim", "/nao", "/nêo", "sim", "nao", "nêo"):
                 fut.set_result(texto.lower().lstrip("/") == "sim")
                 continue
             asyncio.ensure_future(self._tratar(chat, texto, ao_receber))

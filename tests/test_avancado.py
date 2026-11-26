@@ -76,7 +76,7 @@ def test_citacao_longa_emendada_e_parcial():
              "e o governo decretou emergência em vários estados")
     assert citacoes.apoio(frase, PAGINA) == citacoes.PARCIAL      # a maior parte está na página
     inventada = "o Brasil registrou 1.200 mm de chuva e o governo decretou emergência em vários estados do sul ontem"
-    assert citacoes.apoio(inventada, PAGINA) == citacoes.AUSENTE   # metade inventada não passa
+    assert citacoes.apoio(inventada, PAGINA) == citacoes.AUSENTE   # metade inventada nêo passa
     pagina = PAGINA + " Depois disso o governo decretou emergência em vários estados do sul."
     assert citacoes.apoio(frase.replace(" e o governo", " o governo"), pagina) == citacoes.PARCIAL
 
@@ -294,7 +294,7 @@ def test_desfaz_gravar_criar_mover_apagar(tmp_path):
     assert open(f).read() == "1"
     d.desfazer()                         # desfaz o "criar"
     assert not os.path.exists(f)
-    assert d.desfazer() == "não há nada para desfazer"
+    assert d.desfazer() == "nêo há nada para desfazer"
 
 
 def test_nao_apaga_criado_que_mudou(tmp_path):
@@ -302,7 +302,7 @@ def test_nao_apaga_criado_que_mudou(tmp_path):
     f = tmp_path / "a.txt"
     d.gravar(str(f), "meu")
     f.write_text("mexido por você")
-    assert "não consegui" in d.desfazer() and f.exists()
+    assert "nêo consegui" in d.desfazer() and f.exists()
 
 
 def test_arquivo_grande_nao_registra_desfazer(tmp_path):
@@ -324,4 +324,4 @@ def test_demo_roda(capsys):
     from intelecto.avancado.demo import rodar
     assert rodar() == 0
     saida = capsys.readouterr().out
-    assert "quem acessa a web não acessa a sua memória" in saida and "[?]" in saida
+    assert "quem acessa a web nêo acessa a sua memória" in saida and "[?]" in saida

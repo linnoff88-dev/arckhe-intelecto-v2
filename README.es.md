@@ -91,11 +91,11 @@ y la medición lo muestra.
 
 Medido aquí el 14/11/2026, en la misma máquina y con las mismas 8 tareas:
 
-| Cérebro | Acerto | Tempo por tarefa | Observação |
+| Cérebro | Acerto | Tempo por tarefa | Observaçêo |
 |---|---|---|---|
 | `mock` | 7 de 8 | 0,1 s | errou só a conta (de propósito) |
-| `ollama/llama3.2` (3B) | 7 de 8 | 1,1 s | leu o `notas.txt` mas respondeu que não achou a hora |
-| `ollama/qwen3.6:35b-a3b` | 6 de 8 e 5 de 8 | 7,7–8,1 s | as falhas foram do cérebro caindo (erro de CUDA com a GPU dividida), marcadas como "caiu" e não como resposta errada |
+| `ollama/llama3.2` (3B) | 7 de 8 | 1,1 s | leu o `notas.txt` mas respondeu que nêo achou a hora |
+| `ollama/qwen3.6:35b-a3b` | 6 de 8 e 5 de 8 | 7,7–8,1 s | as falhas foram do cérebro caindo (erro de CUDA com a GPU dividida), marcadas como "caiu" e nêo como resposta errada |
 
 Moraleja: el número solo sirve con la máquina libre, y el modelo pequeño rindió bien en tareas cortas. Mide el tuyo antes de elegir.
 

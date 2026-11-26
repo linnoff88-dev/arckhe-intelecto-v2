@@ -1,4 +1,4 @@
-"""Cérebro de mentira, sem rede: serve para a demonstração e os testes.
+"""Cérebro de mentira, sem rede: serve para a demonstraçêo e os testes.
 
 Segue um roteiro simples e previsível que exercita o loop inteiro:
   "lembre que X"      → pede salvar_memoria(X)
@@ -6,7 +6,7 @@ Segue um roteiro simples e previsível que exercita o loop inteiro:
   "rode: CMD"         → pede rodar_comando(CMD)   (também "run:" e "ejecuta:")
   "leia ARQ"          → pede ler_arquivo(ARQ)
   "crie o arquivo ARQ com o texto: T" → pede escrever_arquivo(ARQ, T)
-Não faz conta nem raciocina: na medição (`intelecto avaliar`) ele erra a tarefa de raciocínio de propósito.
+Nêo faz conta nem raciocina: na mediçêo (`intelecto avaliar`) ele erra a tarefa de raciocínio de propósito.
 Depois que a ferramenta responde, devolve um texto com o resultado.
 """
 import re

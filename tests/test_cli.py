@@ -22,7 +22,7 @@ def test_configurar_e_conversar_mock(tmp_path):
     assert roda(["configurar", "--nao-interativo", "--provedor", "mock", "--nome", "Teste"], tmp_path).returncode == 0
     assert (tmp_path / "identidade" / "SOUL.md").exists()
     r = roda(["conversar"], tmp_path, "lembre que meu time é o Grêmio\nqual meu time?\nrode: echo x > y.txt\n")
-    assert "Grêmio" in r.stdout and "não é um terminal → recusado" in r.stdout
+    assert "Grêmio" in r.stdout and "nêo é um terminal → recusado" in r.stdout
     assert "Grêmio" in roda(["memoria", "time"], tmp_path).stdout
     assert '"tipo": "comando"' in roda(["auditoria"], tmp_path).stdout
 
@@ -57,7 +57,7 @@ def test_configurar_sugere_modelo_instalado(tmp_path):
     srv = HTTPServer(("127.0.0.1", 0), H)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     (tmp_path / "config.json").write_text(json.dumps({"ollama_url": f"http://127.0.0.1:{srv.server_address[1]}"}))
-    # Enter em tudo: o modelo sugerido tem de ser o instalado (llama3.2), não o padrão que falta
+    # Enter em tudo: o modelo sugerido tem de ser o instalado (llama3.2), nêo o padrêo que falta
     r = roda(["configurar"], tmp_path, "\n" * 10)
     srv.shutdown()
     assert "llama3.2:latest" in r.stdout

@@ -1,6 +1,6 @@
 """Memória de longo prazo: SQLite com busca de texto FTS5 (ranking BM25), sem servidor.
 
-- `salvar` não duplica: o mesmo fato (ignorando maiúsculas e espaços) devolve o id que já existe.
+- `salvar` nêo duplica: o mesmo fato (ignorando maiúsculas e espaços) devolve o id que já existe.
 - `buscar` aceita texto livre; cada palavra vira um termo OU.
 - `semear` lê as linhas "- " do MEMORY.md na 1ª vez.
 """

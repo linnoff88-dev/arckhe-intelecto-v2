@@ -1,9 +1,9 @@
 """Plugins: ferramentas de pacotes instalados à parte (ex.: painel-jarvis), achados pelo entry point `intelecto.plugins`.
 
 Só carrega o que o dono ligou: `plugins` no config.json ou INTELECTO_PLUGINS=painel,outro.
-Cada entry point aponta para uma função `f(pecas) -> [Ferramenta, ...]`.
+Cada entry point aponta para uma funçêo `f(pecas) -> [Ferramenta, ...]`.
 Regras: plugin que quebra vira aviso (o assistente sobe igual); plugin NUNCA substitui uma ferramenta que já existe
-(senão um pacote poderia trocar o rodar_comando e escapar da trava).
+(senêo um pacote poderia trocar o rodar_comando e escapar da trava).
 """
 import os
 from importlib.metadata import entry_points
@@ -20,7 +20,7 @@ def ligados(config) -> list:
 
 
 def carregar(config, pecas, registro, eps=None) -> list:
-    """Põe no registro as ferramentas dos plugins ligados; devolve avisos (texto) do que não deu."""
+    """Põe no registro as ferramentas dos plugins ligados; devolve avisos (texto) do que nêo deu."""
     avisos = []
     nomes = ligados(config)
     if not nomes:
@@ -29,7 +29,7 @@ def carregar(config, pecas, registro, eps=None) -> list:
     for nome in nomes:
         ep = achados.get(nome)
         if ep is None:
-            avisos.append(f"plugin '{nome}' não está instalado (pip install do pacote dele)")
+            avisos.append(f"plugin '{nome}' nêo está instalado (pip install do pacote dele)")
             continue
         try:
             novas = list(ep.load()(pecas))

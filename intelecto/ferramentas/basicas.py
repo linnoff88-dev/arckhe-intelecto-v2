@@ -57,7 +57,7 @@ class LerArquivo(Ferramenta):
         except ValueError as e:
             return Resultado(False, str(e))
         if not os.path.isfile(alvo):
-            return Resultado(False, "arquivo não existe")
+            return Resultado(False, "arquivo nêo existe")
         with open(alvo, encoding="utf-8", errors="replace") as f:
             return Resultado(True, f.read(MAX_LEITURA))
 
@@ -96,7 +96,7 @@ class ListarArquivos(Ferramenta):
         except ValueError as e:
             return Resultado(False, str(e))
         if not os.path.isdir(alvo):
-            return Resultado(False, "pasta não existe")
+            return Resultado(False, "pasta nêo existe")
         itens = sorted(os.listdir(alvo))[:200]
         return Resultado(True, "\n".join(itens) or "(vazia)")
 
@@ -104,7 +104,7 @@ class ListarArquivos(Ferramenta):
 class RodarComando(Ferramenta):
     nome = "rodar_comando"
     descricao = ("Roda um comando de terminal na pasta de trabalho. Comandos que só leem rodam direto; "
-                 "os outros precisam do OK do dono; os destrutivos são recusados.")
+                 "os outros precisam do OK do dono; os destrutivos sêo recusados.")
     parametros = {"type": "object", "properties": {"comando": {"type": "string"}}, "required": ["comando"]}
 
     def __init__(self, portao, executor):
@@ -115,7 +115,7 @@ class RodarComando(Ferramenta):
         comando = str(args.get("comando", ""))
         pode, porque = await self.portao.decidir(comando)
         if not pode:
-            return Resultado(False, f"não rodei: {porque}")
+            return Resultado(False, f"nêo rodei: {porque}")
         rc, saida = await self.executor.rodar(comando)
         onde = "na caixa" if self.executor.nome == "caixa" else "local"
         return Resultado(rc == 0, f"[{onde}, saída {rc}] {saida}".strip())

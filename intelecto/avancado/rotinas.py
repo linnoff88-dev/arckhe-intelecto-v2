@@ -9,7 +9,7 @@ O quê (tipo da rotina): "lembrete" (diz um texto), "instrucao" (o assistente fa
 uma tarefa de fundo).
 
 ATRASO TRATADO DE PROPÓSITO. Se a rotina venceu com o assistente desligado ou ocupado, ela ainda roda
-enquanto fizer sentido: lembrete até 2 h de atraso, instrução até 45 min, tarefa até 6 h. Passou disso,
+enquanto fizer sentido: lembrete até 2 h de atraso, instruçêo até 45 min, tarefa até 6 h. Passou disso,
 é pulada e o histórico diz por quê (nada de um "bom dia" às 15 h).
 
 HORÁRIO DE SILÊNCIO ("23:00-07:00") segura só o que ninguém pediu para aquela hora (rotina marcada
@@ -45,7 +45,7 @@ def dentro(entre: str, dt: datetime) -> bool:
 
 
 def proxima(quando: dict, depois: datetime):
-    """A próxima vez estritamente depois de `depois` (ou None se não há mais)."""
+    """A próxima vez estritamente depois de `depois` (ou None se nêo há mais)."""
     tipo = quando.get("tipo")
     if tipo == "uma_vez":
         em = datetime.fromisoformat(quando["em"])
@@ -97,7 +97,7 @@ class Rotinas:
             raise ValueError(f"tipo deve ser um de {TIPOS}")
         nxt = proxima(quando, agora)
         if nxt is None:
-            raise ValueError("essa rotina não tem nenhuma próxima vez (data no passado?)")
+            raise ValueError("essa rotina nêo tem nenhuma próxima vez (data no passado?)")
         rid = secrets.token_hex(3)
         self._doc["rotinas"].append({"id": rid, "nome": nome, "tipo": tipo, "quando": quando, "texto": texto,
                                      "silenciavel": bool(silenciavel), "ativa": True,

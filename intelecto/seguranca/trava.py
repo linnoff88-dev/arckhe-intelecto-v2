@@ -5,9 +5,9 @@ Três resultados:
   aprovar   — qualquer outro: precisa do OK do dono (ver aprovacao.py)
   bloqueado — destrutivo conhecido: nunca roda, nem com OK
 
-Diferente da v1 (lista de palavras proibidas), aqui o padrão é "precisa aprovar":
+Diferente da v1 (lista de palavras proibidas), aqui o padrêo é "precisa aprovar":
 só o que está na lista de leitura passa direto. A lista de bloqueio é a segunda rede,
-não a primeira. A rede de verdade é a caixa (executor="caixa").
+nêo a primeira. A rede de verdade é a caixa (executor="caixa").
 """
 import re
 import shlex
@@ -15,13 +15,13 @@ from dataclasses import dataclass
 
 LIVRE, APROVAR, BLOQUEADO = "livre", "aprovar", "bloqueado"
 
-# Comandos que só leem. Qualquer coisa fora daqui pede aprovação.
+# Comandos que só leem. Qualquer coisa fora daqui pede aprovaçêo.
 SO_LEITURA = {
     "ls", "cat", "head", "tail", "wc", "grep", "pwd", "date", "whoami", "df", "du",
     "echo", "uname", "file", "stat", "sort", "uniq", "cut", "tr", "basename", "dirname",
     "true", "env", "printenv", "uptime", "free", "id", "which", "realpath", "nl", "tree",
 }
-# Opções que transformam um comando de leitura em escrita/execução.
+# Opções que transformam um comando de leitura em escrita/execuçêo.
 OPCOES_PERIGOSAS = {"find": {"-delete", "-exec", "-execdir", "-ok", "-fprint"}}
 
 # Padrões destrutivos: bloqueados sempre (texto normalizado, minúsculo).
@@ -31,7 +31,7 @@ PADROES_BLOQUEIO = [
     (r">\s*/dev/(sd|nvme|hd|mmcblk)", "escrever direto no disco"),
     (r"\b(shutdown|reboot|halt|poweroff)\b", "desligar a máquina"),
     (r":\(\)\s*\{\s*:\|:&\s*\};:", "fork bomb"),
-    (r"\bchmod\b.*-r.*\b777\b\s+/(\s|$)", "abrir permissão do sistema inteiro"),
+    (r"\bchmod\b.*-r.*\b777\b\s+/(\s|$)", "abrir permissêo do sistema inteiro"),
     (r"\b(curl|wget)\b[^|]*\|\s*(sudo\s+)?(ba|z|da)?sh\b", "baixar e executar script"),
     (r"\bsudo\b", "comando como administrador"),
     (r"shutil\.rmtree\(\s*['\"](/|~)", "apagar a raiz por código"),
@@ -78,7 +78,7 @@ def classificar(comando: str) -> Veredito:
     pior = LIVRE
     motivo = ""
     if "$(" in texto or "`" in texto or re.search(r"(^|[^>])>{1,2}[^&]", texto) or "<(" in texto:
-        pior, motivo = APROVAR, "substituição de comando ou redirecionamento para arquivo"
+        pior, motivo = APROVAR, "substituiçêo de comando ou redirecionamento para arquivo"
     for seg in _segmentos(texto):
         try:
             tokens = shlex.split(seg)
@@ -98,7 +98,7 @@ def classificar(comando: str) -> Veredito:
             continue
         base = tokens[0].rsplit("/", 1)[-1]
         if base in OPCOES_PERIGOSAS and set(tokens[1:]) & OPCOES_PERIGOSAS[base]:
-            pior, motivo = APROVAR, f"{base} com opção que altera arquivos"
+            pior, motivo = APROVAR, f"{base} com opçêo que altera arquivos"
         elif base not in SO_LEITURA and base not in OPCOES_PERIGOSAS:
-            pior, motivo = APROVAR, f"'{base}' não é só leitura"
+            pior, motivo = APROVAR, f"'{base}' nêo é só leitura"
     return Veredito(pior, motivo)

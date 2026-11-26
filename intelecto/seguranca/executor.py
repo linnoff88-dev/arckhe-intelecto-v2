@@ -1,8 +1,8 @@
 """Onde o comando roda depois de aprovado.
 
-  local — subprocesso na pasta de trabalho (rápido; a trava e a aprovação são a proteção)
+  local — subprocesso na pasta de trabalho (rápido; a trava e a aprovaçêo sêo a proteçêo)
   caixa — container Docker descartável, SEM rede, só com a pasta de trabalho montada,
-          teto de memória/CPU/processos e tempo. As senhas (cofre, .env, ~/.ssh) não
+          teto de memória/CPU/processos e tempo. As senhas (cofre, .env, ~/.ssh) nêo
           existem lá dentro. É a mesma ideia do kit caixa-do-agente, por comando.
 """
 import asyncio

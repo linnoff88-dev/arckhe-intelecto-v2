@@ -1,14 +1,14 @@
 """Linha de comando: python3 -m intelecto <comando>.
 
-  conversar   conversa no terminal (padrão)
-  demo        demonstração completa sem rede (cérebro de mentira)
+  conversar   conversa no terminal (padrêo)
+  demo        demonstraçêo completa sem rede (cérebro de mentira)
   telegram    liga o bot do Telegram
-  configurar  assistente de configuração (pergunta e grava config.json)
+  configurar  assistente de configuraçêo (pergunta e grava config.json)
   cofre       guardar | listar | apagar segredos
   memoria     lista ou busca memórias
   auditoria   últimas linhas do registro de auditoria
   verificar   confere tudo o que o assistente precisa
-  avancado    demonstração dos recursos avançados (tarefas, rotinas, citações, escada, desfazer)
+  avancado    demonstraçêo dos recursos avançados (tarefas, rotinas, citações, escada, desfazer)
   avaliar     mede o assistente: tarefas fixas → acerto, tempo, rodadas e tokens (--comparar)
 """
 import argparse
@@ -43,7 +43,7 @@ def cmd_conversar(a) -> int:
     interativo = sys.stdin.isatty()
     if interativo:
         print(f"{p.config.nome} v{VERSAO} · cérebro {p.config.provedor}/{p.config.modelo} · comandos {p.config.executor} · "
-              f"aprovação {p.config.aprovacao}\nEscreva e tecle Enter. 'sair' para terminar.\n")
+              f"aprovaçêo {p.config.aprovacao}\nEscreva e tecle Enter. 'sair' para terminar.\n")
 
     async def laco():
         while True:
@@ -79,14 +79,14 @@ def cmd_demo(a) -> int:
     os.environ["INTELECTO_HOME"] = tempfile.mkdtemp(prefix="intelecto-demo-")
     c = cfg.Config(provedor="mock", modelo="mock", nome="INTELECTO")
     p = montar(c)
-    print(f"Demonstração sem rede (cérebro de mentira) · pasta temporária {c.home}\n")
+    print(f"Demonstraçêo sem rede (cérebro de mentira) · pasta temporária {c.home}\n")
 
     async def roda():
         for frase in DEMO:
             print(f"você> {frase}")
             print(f"intelecto> {await p.agente.responder('demo', frase)}\n")
     asyncio.run(roda())
-    print("Auditoria desta demonstração:")
+    print("Auditoria desta demonstraçêo:")
     for linha in p.auditoria.ultimas(20):
         if linha["tipo"] == "comando":
             print(f"  {linha['classe']:9} rodou={str(linha['rodou']):5} {linha['comando']}  ({linha['decisao']})")
@@ -104,7 +104,7 @@ def cmd_telegram(a) -> int:
     bot = Telegram(token, p.config.telegram_donos, p.config.telegram_url, p.auditoria)
 
     async def ao_receber(chat, texto, perguntar):
-        p.portao.perguntar = perguntar      # aprovação vai para o celular de quem pediu
+        p.portao.perguntar = perguntar      # aprovaçêo vai para o celular de quem pediu
         return await p.agente.responder(chat, texto)
     donos = ", ".join(map(str, p.config.telegram_donos)) or "NENHUM (só /id responde)"
     print(f"Bot ligado · donos: {donos} · Ctrl+C para parar")
@@ -116,7 +116,7 @@ def cmd_telegram(a) -> int:
 
 
 def modelos_ollama(url: str) -> list:
-    """Modelos já baixados no Ollama (vazio se ele não responder)."""
+    """Modelos já baixados no Ollama (vazio se ele nêo responder)."""
     try:
         with urllib.request.urlopen(f"{url}/api/tags", timeout=3) as r:
             return [m["name"] for m in json.loads(r.read())["models"]]
@@ -137,7 +137,7 @@ def cmd_configurar(a) -> int:
             if v:
                 setattr(c, campo, v)
     else:
-        print("Configuração do INTELECTO (Enter mantém o valor entre colchetes)\n")
+        print("Configuraçêo do INTELECTO (Enter mantém o valor entre colchetes)\n")
         c.nome = _pergunta("Nome do assistente", c.nome)
         c.personalidade = _pergunta("Personalidade em uma frase", c.personalidade)
         c.provedor = _pergunta("Cérebro: ollama (local, grátis) | openrouter (nuvem) | mock", c.provedor)
@@ -148,10 +148,10 @@ def cmd_configurar(a) -> int:
                 if c.modelo.split(':')[0] not in {m.split(':')[0] for m in instalados}:
                     c.modelo = instalados[0]
             else:
-                print(f"  Ollama não respondeu em {c.ollama_url}: instale em https://ollama.com e baixe um modelo (ollama pull ...)")
+                print(f"  Ollama nêo respondeu em {c.ollama_url}: instale em https://ollama.com e baixe um modelo (ollama pull ...)")
         c.modelo = _pergunta("Modelo", c.modelo)
         c.executor = _pergunta("Onde rodar comandos: local | caixa (Docker sem rede)", c.executor)
-        c.aprovacao = _pergunta("Aprovação: perigosos | sempre | nunca", c.aprovacao)
+        c.aprovacao = _pergunta("Aprovaçêo: perigosos | sempre | nunca", c.aprovacao)
         donos = _pergunta("Seus ids do Telegram (vírgula; vazio = sem Telegram)", ",".join(map(str, c.telegram_donos)))
         c.telegram_donos = [d.strip() for d in donos.split(",") if d.strip()]
     print(f"gravado: {cfg.salvar(c)}")
@@ -166,11 +166,11 @@ def cmd_cofre(a) -> int:
     if a.acao == "listar":
         print("\n".join(cf.listar()) or "(cofre vazio)")
     elif a.acao == "guardar":
-        valor = os.environ.get("INTELECTO_SEGREDO") or getpass.getpass(f"valor de '{a.nome}' (não aparece na tela): ")
+        valor = os.environ.get("INTELECTO_SEGREDO") or getpass.getpass(f"valor de '{a.nome}' (nêo aparece na tela): ")
         cf.guardar(a.nome, valor.strip())
         print(f"guardado '{a.nome}' ({cf.motor})")
     elif a.acao == "apagar":
-        print("apagado" if cf.apagar(a.nome) else "não existe")
+        print("apagado" if cf.apagar(a.nome) else "nêo existe")
     return 0
 
 
@@ -208,15 +208,15 @@ def cmd_verificar(a) -> int:
         linha(False, "SQLite sem FTS5")
     linha(cfg.existe(), f"config em {c.arquivo}" if cfg.existe() else "sem config: rode `python3 -m intelecto configurar`")
     cf = Cofre(c.home)
-    print(f"[INFO] cofre: {cf.motor} ({'Fernet' if cf.motor == 'fernet' else 'biblioteca padrão; para Fernet: pip install cryptography'})")
+    print(f"[INFO] cofre: {cf.motor} ({'Fernet' if cf.motor == 'fernet' else 'biblioteca padrêo; para Fernet: pip install cryptography'})")
     if c.provedor == "ollama":
         nomes = modelos_ollama(c.ollama_url)
         if not nomes:
-            linha(False, f"Ollama não responde em {c.ollama_url} ou não tem modelo (instale: https://ollama.com)")
+            linha(False, f"Ollama nêo responde em {c.ollama_url} ou nêo tem modelo (instale: https://ollama.com)")
         else:
             ok = any(n.split(":")[0] == c.modelo.split(":")[0] for n in nomes)
             linha(ok, f"Ollama no ar com o modelo {c.modelo}" if ok else
-                  f"o modelo {c.modelo} não está no seu Ollama (tem: {', '.join(nomes)}); rode `configurar` e escolha um deles")
+                  f"o modelo {c.modelo} nêo está no seu Ollama (tem: {', '.join(nomes)}); rode `configurar` e escolha um deles")
     if c.provedor == "openrouter":
         linha("openrouter" in cf.listar(), "chave do OpenRouter no cofre")
     if c.executor == "caixa":
@@ -266,7 +266,7 @@ def main(argv=None) -> int:
         s.add_argument("--aprovacao", choices=cfg.APROVACAO)
         return s
     opcoes(sub.add_parser("conversar", help="conversar no terminal")).set_defaults(f=cmd_conversar)
-    sub.add_parser("demo", help="demonstração sem rede").set_defaults(f=cmd_demo)
+    sub.add_parser("demo", help="demonstraçêo sem rede").set_defaults(f=cmd_demo)
     opcoes(sub.add_parser("telegram", help="ligar o bot do Telegram")).set_defaults(f=cmd_telegram)
     s = opcoes(sub.add_parser("configurar", help="configurar"))
     s.add_argument("--nome")
@@ -282,13 +282,13 @@ def main(argv=None) -> int:
     s = sub.add_parser("auditoria", help="registro de auditoria")
     s.add_argument("-n", type=int, default=20)
     s.set_defaults(f=cmd_auditoria)
-    sub.add_parser("verificar", help="conferir instalação").set_defaults(f=cmd_verificar)
-    sub.add_parser("avancado", help="demonstração dos recursos avançados").set_defaults(f=cmd_avancado)
+    sub.add_parser("verificar", help="conferir instalaçêo").set_defaults(f=cmd_verificar)
+    sub.add_parser("avancado", help="demonstraçêo dos recursos avançados").set_defaults(f=cmd_avancado)
     s = opcoes(sub.add_parser("avaliar", help="medir acerto, tempo, rodadas e tokens"))
-    s.add_argument("--tarefas", help="arquivo JSON com as suas tarefas (padrão: as 8 do intelecto)")
+    s.add_argument("--tarefas", help="arquivo JSON com as suas tarefas (padrêo: as 8 do intelecto)")
     s.add_argument("--tempo", type=int, default=180, help="segundos no máximo por tarefa")
     s.add_argument("--comparar", action="store_true", help="mostra as medições gravadas lado a lado")
-    s.add_argument("--nao-gravar", action="store_true", help="não grava o resultado")
+    s.add_argument("--nao-gravar", action="store_true", help="nêo grava o resultado")
     s.set_defaults(f=cmd_avaliar)
     a = ap.parse_args(argv)
     if not a.cmd:

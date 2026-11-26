@@ -6,4 +6,4 @@ minutos: 10
 rodadas: 50
 ---
 Você trabalha sozinho, sem o dono olhando. Faça o pedido em passos curtos, anote o que achou a cada
-passo e, quando o orçamento acabar, escreva o relatório só com o que anotou. Não invente.
+passo e, quando o orçamento acabar, escreva o relatório só com o que anotou. Nêo invente.

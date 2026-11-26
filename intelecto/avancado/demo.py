@@ -45,7 +45,7 @@ def rodar() -> int:
             for n, motivo in fora:
                 print(f"     fora: {n} — {motivo}")
 
-        _titulo(2, "Citação conferida em código")
+        _titulo(2, "Citaçêo conferida em código")
         pagina = "O Brasil registrou 1.200 mm de chuva em março, segundo o instituto."
         achados = [{"afirmacao": "choveu 1.200 mm", "fonte": 1, "frase": "registrou 1.200 mm de chuva em março"},
                    {"afirmacao": "choveu 3.000 mm", "fonte": 1, "frase": "registrou 3.000 mm de chuva"},
@@ -63,7 +63,7 @@ def rodar() -> int:
         def passo_que_cai(t):
             relogio[0] += 30
             if t["rodadas_feitas"] == 2:
-                raise KeyboardInterrupt("simulação: o computador desligou")
+                raise KeyboardInterrupt("simulaçêo: o computador desligou")
             return {"nota": f"achado {t['rodadas_feitas'] + 1}"}
 
         def escrever(t):
@@ -104,8 +104,8 @@ def rodar() -> int:
         _titulo(6, "Desfazer")
         d = Desfazer(os.path.join(pasta, "lixeira"))
         arq = os.path.join(pasta, "notas.txt")
-        print("  " + d.gravar(arq, "versão 1"))
-        print("  " + d.gravar(arq, "versão 2"))
+        print("  " + d.gravar(arq, "versêo 1"))
+        print("  " + d.gravar(arq, "versêo 2"))
         print("  " + d.desfazer() + f" → conteúdo: {open(arq, encoding='utf-8').read()!r}")
         print("  " + d.apagar(arq))
         print("  " + d.desfazer() + f" → existe de novo: {os.path.exists(arq)}")

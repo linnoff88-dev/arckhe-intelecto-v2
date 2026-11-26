@@ -33,7 +33,7 @@ def test_memoria_semeia_uma_vez(tmp_path):
 def test_memoria_persiste_entre_execucoes(home):
     p = _pecas(home)
     asyncio.run(p.agente.responder("t", "lembre que meu cachorro se chama Thor"))
-    p2 = _pecas(home)   # nova "execução", mesmo banco
+    p2 = _pecas(home)   # nova "execuçêo", mesmo banco
     r = asyncio.run(p2.agente.responder("t", "qual o nome do meu cachorro?"))
     assert "Thor" in r
 
@@ -113,9 +113,9 @@ def test_lembre_que_guarda_sem_o_modelo_chamar_ferramenta(home):
     resposta = asyncio.run(p.agente.responder("t", "qual o nome do meu cachorro?"))
     assert "Thor" in resposta          # a memória chega no contexto da pergunta seguinte
     antes = p.memorias.total()
-    asyncio.run(p.agente.responder("t", "lembra quando fomos à praia?"))   # pergunta: não guarda
+    asyncio.run(p.agente.responder("t", "lembra quando fomos à praia?"))   # pergunta: nêo guarda
     assert p.memorias.total() == antes
-    assert p.agente.lembrete_direto("guarde: a reunião é às 15h")[1] == "a reunião é às 15h"
+    assert p.agente.lembrete_direto("guarde: a reuniêo é às 15h")[1] == "a reuniêo é às 15h"
     assert p.agente.lembrete_direto("como você lembra das coisas?") is None
 
 

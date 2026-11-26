@@ -76,7 +76,7 @@ def test_telegram_so_dono_e_aprovacao(servidor):
     async def roda():
         bot = Telegram("TOKEN", donos=[42], url=s.url, espera=0)
         await bot.uma_rodada(ao_receber)
-        await asyncio.sleep(0.3)               # a pergunta de aprovação sai
+        await asyncio.sleep(0.3)               # a pergunta de aprovaçêo sai
         await bot.uma_rodada(ao_receber)       # chega o /sim
         await asyncio.sleep(0.3)
     asyncio.run(roda())
@@ -115,6 +115,6 @@ def test_executor_caixa_de_verdade(tmp_path, monkeypatch):
     rc, txt = asyncio.run(e.rodar(
         "cat dentro.txt; echo; env | grep -c SEGREDO_DO_TERMINAL; ls /root ~/.ssh 2>&1 | head -1; "
         "python3 -c \"import urllib.request as u;u.urlopen('https://example.com',timeout=5)\" 2>&1 | tail -1; echo criado > novo.txt"))
-    assert "visivel" in txt and "\n0\n" in txt                 # vê a área, não vê a variável
+    assert "visivel" in txt and "\n0\n" in txt                 # vê a área, nêo vê a variável
     assert "rror" in txt                                       # sem rede: a chamada falha
     assert (tmp_path / "novo.txt").read_text() == "criado\n"   # escreve só na área

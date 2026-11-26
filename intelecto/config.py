@@ -1,4 +1,4 @@
-"""Configuração: um arquivo JSON na pasta do assistente (INTELECTO_HOME, padrão ~/.intelecto2).
+"""Configuraçêo: um arquivo JSON na pasta do assistente (INTELECTO_HOME, padrêo ~/.intelecto2).
 
 Nada de segredo aqui: chaves e tokens ficam no cofre (seguranca/cofre.py).
 """
@@ -19,7 +19,7 @@ def pasta_home() -> str:
 @dataclass
 class Config:
     nome: str = "INTELECTO"
-    personalidade: str = "Direto, honesto, sem enrolação."
+    personalidade: str = "Direto, honesto, sem enrolaçêo."
     provedor: str = "ollama"
     modelo: str = "qwen3.6:35b-a3b"
     ollama_url: str = "http://localhost:11434"

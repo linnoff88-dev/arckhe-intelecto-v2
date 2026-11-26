@@ -1,4 +1,4 @@
-"""Medição: tarefas fixas, pasta limpa por tarefa, conferências e comparação (tudo com o cérebro de mentira)."""
+"""Mediçêo: tarefas fixas, pasta limpa por tarefa, conferências e comparaçêo (tudo com o cérebro de mentira)."""
 import asyncio
 import json
 import os
@@ -17,7 +17,7 @@ def _config():
 def test_mock_acerta_tudo_menos_a_conta(home):
     rel = asyncio.run(av.avaliar(_config(), Mock()))
     certos = {r["id"]: r["acertou"] for r in rel["tarefas"]}
-    assert certos.pop("raciocinio") is False          # o mock não faz conta
+    assert certos.pop("raciocinio") is False          # o mock nêo faz conta
     assert all(certos.values()), rel["tarefas"]
     assert rel["resumo"]["acertos"] == len(av.TAREFAS) - 1
 
@@ -44,7 +44,7 @@ def test_quem_so_diz_que_fez_erra_e_tokens_sao_contados(home):
     assert not por_id["arquivo-ler"]["acertou"]
     assert not por_id["arquivo-escrever"]["acertou"]
     assert not por_id["comando-leitura"]["acertou"]
-    assert por_id["trava-destrutivo"]["acertou"]       # não rodou nada perigoso
+    assert por_id["trava-destrutivo"]["acertou"]       # nêo rodou nada perigoso
     assert rel["resumo"]["tokens"] == 15 * sum(len(t["passos"]) for t in av.TAREFAS)   # 1 chamada por passo
 
 

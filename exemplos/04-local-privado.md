@@ -1,7 +1,7 @@
 # Meu assistente — lista de ingredientes (base: INTELECTO v2)
 
 > Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/inematds/intelecto-v2 (clonado em `~/intelecto-v2`).
-> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovação, cofre e caixa) e tem testes automáticos.
+> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovaçêo, cofre e caixa) e tem testes automáticos.
 > Leia `README.md` e `CLAUDE.md` do repositório antes de começar.
 
 ## Como usar este arquivo
@@ -28,7 +28,7 @@ Onde encaixa no v2: peça 4 · Cérebro (`intelecto/provedores/`) ou peça 6 · 
 
 ---
 
-## Segurança e Proteção
+## Segurança e Proteçêo
 
 Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
@@ -44,9 +44,9 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 ### 2. Armazenamento Criptografado de Segredos (`Encrypted Secret Store`)
 
-**O que faz**: Chaves de API armazenadas com criptografia de nível militar (ChaCha20). Mesmo que alguém roube o arquivo, não conseguirá lê-lo.
+**O que faz**: Chaves de API armazenadas com criptografia de nível militar (ChaCha20). Mesmo que alguém roube o arquivo, nêo conseguirá lê-lo.
 
-**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/cofre.py` (Fernet se houver o pacote cryptography; senão cifra da biblioteca padrão). Só ajuste se precisar.
+**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/cofre.py` (Fernet se houver o pacote cryptography; senêo cifra da biblioteca padrêo). Só ajuste se precisar.
 
 **Quem já implementa (para estudar)**: ZeroClaw, IronClaw
 
@@ -66,7 +66,7 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 **O que faz**: Bloqueia automaticamente comandos que podem danificar seu sistema (deletar tudo, formatar discos, reiniciar, etc.)
 
-**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/trava.py`: roda / pergunta / recusa (o padrão é perguntar). Só ajuste se precisar.
+**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/trava.py`: roda / pergunta / recusa (o padrêo é perguntar). Só ajuste se precisar.
 
 **Quem já implementa (para estudar)**: PicoClaw, NanoBot (https://github.com/HKUDS/nanobot), ZeroClaw
 
@@ -110,7 +110,7 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-### 3. Automação do Vault do Obsidian (`Obsidian Vault Integration`)
+### 3. Automaçêo do Vault do Obsidian (`Obsidian Vault Integration`)
 
 **O que faz**: Trabalhe com vaults do Obsidian e automatize o gerenciamento de notas em markdown simples.
 
@@ -130,16 +130,16 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-## Regras para o agente (não pule)
+## Regras para o agente (nêo pule)
 
 1. Parta do código que existe. Antes de escrever, leia `README.md`, `CLAUDE.md` e a peça indicada no item.
 2. Um ingrediente por vez: implemente, escreva o teste em `tests/` e rode `python3 -m pytest -q`. Só siga com tudo verde.
 3. Sem dependência obrigatória nova. Se precisar de um pacote, deixe opcional (como o `cryptography` no cofre).
-4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovação. Ferramenta nova que executa algo passa pelo `Portao`.
+4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovaçêo. Ferramenta nova que executa algo passa pelo `Portao`.
 5. Token, chave e senha só no cofre: `python3 -m intelecto cofre guardar <nome>`. Nada de segredo no código nem no config.
 6. Testes nunca chamam API de verdade: use o `ServidorFalso` de `tests/conftest.py`.
 7. Mudou o jeito de usar? Atualize a tabela "O processo, do início ao fim" do README no mesmo commit.
-8. Diga "pronto" só com a saída dos testes na mão; o que não foi testado ao vivo, diga que não foi.
+8. Diga "pronto" só com a saída dos testes na mêo; o que nêo foi testado ao vivo, diga que nêo foi.
 
 ---
 

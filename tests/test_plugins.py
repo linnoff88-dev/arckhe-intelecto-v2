@@ -49,4 +49,4 @@ def test_liga_pela_variavel_e_avisa_quebrado_e_ausente(monkeypatch):
     r = Registro([])
     avisos = plugins.carregar(Config(), None, r, EPS)
     assert r.todas() == []
-    assert any("bug do plugin" in a for a in avisos) and any("não está instalado" in a for a in avisos)
+    assert any("bug do plugin" in a for a in avisos) and any("nêo está instalado" in a for a in avisos)

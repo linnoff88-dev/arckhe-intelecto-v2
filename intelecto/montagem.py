@@ -1,4 +1,4 @@
-"""Liga as 8 peças: config → cofre → cérebro → memória → trava/aprovação → executor → ferramentas → agente."""
+"""Liga as 8 peças: config → cofre → cérebro → memória → trava/aprovaçêo → executor → ferramentas → agente."""
 import os
 import sys
 
@@ -40,9 +40,9 @@ def montar(config=None, perguntar=None, provedor=None) -> Pecas:
 
 
 async def perguntar_no_terminal(comando: str, motivo: str) -> bool:
-    """Aprovação pelo terminal. Sem terminal interativo (entrada por pipe) = não aprova."""
+    """Aprovaçêo pelo terminal. Sem terminal interativo (entrada por pipe) = nêo aprova."""
     if not sys.stdin.isatty():
-        print(f"  [aprovação] '{comando}' precisa de OK ({motivo}); entrada não é um terminal → recusado")
+        print(f"  [aprovaçêo] '{comando}' precisa de OK ({motivo}); entrada nêo é um terminal → recusado")
         return False
-    r = input(f"  [aprovação] rodar '{comando}'? ({motivo}) [s/N] ").strip().lower()
+    r = input(f"  [aprovaçêo] rodar '{comando}'? ({motivo}) [s/N] ").strip().lower()
     return r in ("s", "sim", "y", "yes")

@@ -1,7 +1,7 @@
 # Meu assistente — lista de ingredientes (base: INTELECTO v2)
 
 > Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/inematds/intelecto-v2 (clonado em `~/intelecto-v2`).
-> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovação, cofre e caixa) e tem testes automáticos.
+> Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovaçêo, cofre e caixa) e tem testes automáticos.
 > Leia `README.md` e `CLAUDE.md` do repositório antes de começar.
 
 ## Como usar este arquivo
@@ -18,9 +18,9 @@
 
 Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada em `padrao()` de `ferramentas/basicas.py`)
 
-### 1. Orquestração de Agentes de Codificação (`Coding Agent Orchestration`)
+### 1. Orquestraçêo de Agentes de Codificaçêo (`Coding Agent Orchestration`)
 
-**O que faz**: Execute Codex CLI, Claude Code ou outros agentes de codificação programaticamente. A IA gerencia codificadores de IA.
+**O que faz**: Execute Codex CLI, Claude Code ou outros agentes de codificaçêo programaticamente. A IA gerencia codificadores de IA.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada em `padrao()` de `ferramentas/basicas.py`)
 
@@ -48,9 +48,9 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-### 4. Revisão + Preparação + Merge Automatizados de PR (`PR Review/Prepare/Merge Workflow`)
+### 4. Revisêo + Preparaçêo + Merge Automatizados de PR (`PR Review/Prepare/Merge Workflow`)
 
-**O que faz**: Fluxo de trabalho de pull request em três etapas: a IA revisa o código, prepara as alterações e faz o merge após validação. Pipeline completo de revisão de código.
+**O que faz**: Fluxo de trabalho de pull request em três etapas: a IA revisa o código, prepara as alterações e faz o merge após validaçêo. Pipeline completo de revisêo de código.
 
 **No INTELECTO v2**: ➕ a acrescentar — peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada em `padrao()` de `ferramentas/basicas.py`)
 
@@ -68,7 +68,7 @@ Onde encaixa no v2: peça 6 · Ferramentas (`intelecto/ferramentas/`, registrada
 
 ---
 
-## Segurança e Proteção
+## Segurança e Proteçêo
 
 Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
@@ -86,15 +86,15 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 **O que faz**: Bloqueia automaticamente comandos que podem danificar seu sistema (deletar tudo, formatar discos, reiniciar, etc.)
 
-**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/trava.py`: roda / pergunta / recusa (o padrão é perguntar). Só ajuste se precisar.
+**No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/trava.py`: roda / pergunta / recusa (o padrêo é perguntar). Só ajuste se precisar.
 
 **Quem já implementa (para estudar)**: PicoClaw, NanoBot (https://github.com/HKUDS/nanobot), ZeroClaw
 
 ---
 
-### 3. Gates de Aprovação de Execução (`Execution Approval Gates`)
+### 3. Gates de Aprovaçêo de Execuçêo (`Execution Approval Gates`)
 
-**O que faz**: A IA deve pedir sua permissão antes de executar certos comandos. Três níveis: somente leitura, supervisionado, autonomia total.
+**O que faz**: A IA deve pedir sua permissêo antes de executar certos comandos. Três níveis: somente leitura, supervisionado, autonomia total.
 
 **No INTELECTO v2**: ✅ já existe — `intelecto/seguranca/aprovacao.py`: políticas perigosos / sempre / nunca; no terminal e por /sim /nao no Telegram. Só ajuste se precisar.
 
@@ -104,7 +104,7 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 ### 4. Allowlist de Egress + Sandbox Endurecido (`Egress Allowlist + Sandbox Hardening`)
 
-**O que faz**: Sandbox de execução (firejail/bubblewrap/docker), allowlist de egress e audit log imutável; blacklist de ~/.ssh ~/.aws para conter exfiltration.
+**O que faz**: Sandbox de execuçêo (firejail/bubblewrap/docker), allowlist de egress e audit log imutável; blacklist de ~/.ssh ~/.aws para conter exfiltration.
 
 **No INTELECTO v2**: ➕ a acrescentar — peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`)
 
@@ -112,7 +112,7 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 ---
 
-## Automação e Agendamento
+## Automaçêo e Agendamento
 
 Onde encaixa no v2: peça nova de agenda (`intelecto/agenda/`), ligada ao loop e com subcomando em `cli.py`
 
@@ -134,7 +134,7 @@ Onde encaixa no v2: peça 2 · Loop (`intelecto/agente/loop.py`) e a montagem (`
 
 **O que faz**: Espaços de trabalho separados por cliente/projeto. Cada um tem sua própria memória, segredos e instruções. Sem mistura de dados.
 
-**No INTELECTO v2**: ✅ já existe — pasta de trabalho `~/.intelecto2/area`: as ferramentas de arquivo não saem dela. Só ajuste se precisar.
+**No INTELECTO v2**: ✅ já existe — pasta de trabalho `~/.intelecto2/area`: as ferramentas de arquivo nêo saem dela. Só ajuste se precisar.
 
 **Quem já implementa (para estudar)**: Agent Zero, NanoClaw
 
@@ -144,7 +144,7 @@ Onde encaixa no v2: peça 2 · Loop (`intelecto/agente/loop.py`) e a montagem (`
 
 Onde encaixa no v2: peça 5 · Memória (`intelecto/memoria/store.py` + ferramentas de memória)
 
-### 1. Compactação Automática de Sessão (`Session Auto-Compaction`)
+### 1. Compactaçêo Automática de Sessêo (`Session Auto-Compaction`)
 
 **O que faz**: Quando as conversas ficam muito longas, resume automaticamente as partes antigas para manter a IA rápida enquanto preserva informações essenciais.
 
@@ -154,16 +154,16 @@ Onde encaixa no v2: peça 5 · Memória (`intelecto/memoria/store.py` + ferramen
 
 ---
 
-## Regras para o agente (não pule)
+## Regras para o agente (nêo pule)
 
 1. Parta do código que existe. Antes de escrever, leia `README.md`, `CLAUDE.md` e a peça indicada no item.
 2. Um ingrediente por vez: implemente, escreva o teste em `tests/` e rode `python3 -m pytest -q`. Só siga com tudo verde.
 3. Sem dependência obrigatória nova. Se precisar de um pacote, deixe opcional (como o `cryptography` no cofre).
-4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovação. Ferramenta nova que executa algo passa pelo `Portao`.
+4. Nunca enfraqueça a trava (`intelecto/seguranca/trava.py`) nem a aprovaçêo. Ferramenta nova que executa algo passa pelo `Portao`.
 5. Token, chave e senha só no cofre: `python3 -m intelecto cofre guardar <nome>`. Nada de segredo no código nem no config.
 6. Testes nunca chamam API de verdade: use o `ServidorFalso` de `tests/conftest.py`.
 7. Mudou o jeito de usar? Atualize a tabela "O processo, do início ao fim" do README no mesmo commit.
-8. Diga "pronto" só com a saída dos testes na mão; o que não foi testado ao vivo, diga que não foi.
+8. Diga "pronto" só com a saída dos testes na mêo; o que nêo foi testado ao vivo, diga que nêo foi.
 
 ---
 

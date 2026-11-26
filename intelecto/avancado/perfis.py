@@ -1,13 +1,13 @@
 """Agentes em .md e a regra de quais ferramentas cada um recebe.
 
 Um agente é um arquivo .md: cabeçalho entre linhas '---' (nome, titulo, ferramentas, minutos, rodadas)
-e, embaixo, a instrução. Agente novo = arquivo novo, sem mexer em código.
+e, embaixo, a instruçêo. Agente novo = arquivo novo, sem mexer em código.
 
-AS REGRAS (decididas aqui, no código, e não no prompt — o agente lê páginas de estranhos, e nada
+AS REGRAS (decididas aqui, no código, e nêo no prompt — o agente lê páginas de estranhos, e nada
 do que ele lê pode aumentar o que ele pode fazer):
   1. Web e memória nunca no mesmo agente. Um agente que abre endereços poderia ser levado por uma
      página a colocar o que sabe de você dentro de um endereço. Quem tem web perde a memória.
-  2. Agente de fundo (trabalha sem você olhando) não recebe ferramenta que age: rodar comando,
+  2. Agente de fundo (trabalha sem você olhando) nêo recebe ferramenta que age: rodar comando,
      escrever arquivo fora da pasta da tarefa, mandar mensagem.
   3. Ferramenta que ninguém conhece é descartada, e o motivo fica registrado.
 """
@@ -64,7 +64,7 @@ def ler_perfil(texto: str, arquivo: str = "") -> Perfil:
 
 
 def carregar(pasta: str, log=print) -> dict:
-    """Todos os .md da pasta. Um arquivo com defeito não impede os outros de carregar."""
+    """Todos os .md da pasta. Um arquivo com defeito nêo impede os outros de carregar."""
     perfis = {}
     if not os.path.isdir(pasta):
         return perfis
@@ -88,13 +88,13 @@ def permitidas(pedidas, fundo: bool = True) -> tuple:
         if n not in CONHECIDAS:
             fora.append((n, "ferramenta desconhecida"))
         elif fundo and n in AGEM:
-            fora.append((n, "agente de fundo não recebe ferramenta que age"))
+            fora.append((n, "agente de fundo nêo recebe ferramenta que age"))
         else:
             nomes.append(n)
     if WEB & set(nomes):
         for n in [x for x in nomes if x in MEMORIA]:
             nomes.remove(n)
-            fora.append((n, "quem acessa a web não acessa a sua memória"))
+            fora.append((n, "quem acessa a web nêo acessa a sua memória"))
     return nomes, fora
 
 

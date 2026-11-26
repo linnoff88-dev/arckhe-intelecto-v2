@@ -48,10 +48,10 @@ class Agente:
 
     def lembrete_direto(self, pergunta: str):
         """"lembre que X" é guardado aqui mesmo, sem depender do modelo chamar a ferramenta
-        (modelos pequenos, como o llama3.2, quase não chamam). Devolve (id, fato) ou None."""
+        (modelos pequenos, como o llama3.2, quase nêo chamam). Devolve (id, fato) ou None."""
         texto = pergunta.strip()
         m = LEMBRETE.match(texto)
-        if not m or texto.endswith("?"):   # "lembra quando…?" é pergunta, não pedido
+        if not m or texto.endswith("?"):   # "lembra quando…?" é pergunta, nêo pedido
             return None
         fato = m.group("fato").strip().rstrip(".!")
         if len(fato) < 3:
@@ -67,7 +67,7 @@ class Agente:
         guardado = self.lembrete_direto(pergunta)
         if guardado:
             msgs.insert(-1, Mensagem("system", f"Este fato JÁ foi guardado na memória (#{guardado[0]}): {guardado[1]}. "
-                                               "Confirme ao dono em uma frase curta; não precisa chamar salvar_memoria."))
+                                               "Confirme ao dono em uma frase curta; nêo precisa chamar salvar_memoria."))
         defs = self.registro.definicoes() if self.registro else None
         final = ""
         try:
@@ -94,7 +94,7 @@ class Agente:
         except ErroProvedor as e:
             if self.auditoria:
                 self.auditoria.registrar("erro", chat=chat, erro=str(e))
-            return f"Não consegui falar com o cérebro ({self.provedor.nome}): {e}"
+            return f"Nêo consegui falar com o cérebro ({self.provedor.nome}): {e}"
         final = final.strip() or "(sem resposta)"
         hist += [Mensagem("user", pergunta), Mensagem("assistant", final)]
         del hist[:-20]   # guarda as últimas 10 trocas
