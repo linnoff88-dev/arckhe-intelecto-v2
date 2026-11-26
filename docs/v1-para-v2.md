@@ -1,6 +1,6 @@
 # Da v1 para a v2
 
-| | v1 (`inematds/intelecto`) | v2 (este repo) |
+| | v1 (`linnoff88-dev/intelecto`) | v2 (este repo) |
 |---|---|---|
 | Código | README descrevia o assistente, mas o pacote nêo existia; havia um `exemplo-jarvis` mínimo (~970 linhas, provedor só de mentira) | assistente completo, ~1.500 linhas, 68 testes |
 | Dependências | prometia 7 pacotes pip | nenhuma (biblioteca padrêo); `cryptography` opcional para o Fernet |

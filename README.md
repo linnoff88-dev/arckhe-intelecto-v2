@@ -6,7 +6,7 @@
 </div>
 
 
-[![INTELECTO v2 ê¢â¬â Seu Jarvis seguro](guia/assets/banner.jpg)](https://inematds.github.io/intelecto-v2/guia/)
+[![INTELECTO v2 ê¢â¬â Seu Jarvis seguro](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -25,16 +25,16 @@ cada comando roda num container descartêÂ¡vel sem internet.
 
 ## ê°Å¸Å½â Curso grêÂ¡tis
 
-**Seu Jarvis seguro: INTELECTO v2 e caixa-do-agente** (9 aulas, PT/EN/ES): **https://inematds.github.io/intelecto-v2-curso/**
+**Seu Jarvis seguro: INTELECTO v2 e caixa-do-agente** (9 aulas, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/**
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/intelecto-v2/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## Em 1 minuto
 
 ```bash
-cd ~ && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2
+cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2
 python3 -m intelecto demo          # demonstraêÂ§êÂ£o completa, sem internet e sem modelo
 python3 -m intelecto configurar    # escolhe nome, personalidade, cêÂ©rebro, onde rodar comandos
 python3 -m intelecto               # conversa no terminal
@@ -55,7 +55,7 @@ python3 -m intelecto               # conversa no terminal
 
 ## Monte o seu: a mercearia e 5 exemplos prontos
 
-O INTELECTO v2 êÂ© a base que jêÂ¡ funciona. Para ir alêÂ©m, a **mercearia** (https://inematds.github.io/intelecto-v2/guia/mercearia/)
+O INTELECTO v2 êÂ© a base que jêÂ¡ funciona. Para ir alêÂ©m, a **mercearia** (https://linnoff88-dev.github.io/arckhe-/guia/mercearia/)
 tem 144 ingredientes de 12 projetos de agentes. VocêÂª escolhe, ela gera o **`meu-assistente.md`**, e o Claude Code ou o
 Codex constrêÂ³i em cima do INTELECTO. Cada item vem marcado: ê¢Åâ¦ jêÂ¡ existe no v2 (com o arquivo), ê°Å¸Å¸Â¡ parcial, ê¢Å¾â¢ a acrescentar
 (com a peêÂ§a onde encaixa), e o arquivo termina com as regras para o agente (um item por vez, com teste).
@@ -117,14 +117,14 @@ Ferramentas novas podem vir de outro pacote, sem mexer no cêÂ³digo do INTEL
 `INTELECTO_PLUGINS=painel`. Plugin que nêÂ£o estêÂ¡ ligado nêÂ£o carrega; plugin que quebra vira aviso e o assistente
 sobe igual; e um plugin **nunca** substitui uma ferramenta de fêÂ¡brica (o `rodar_comando` e a trava continuam os mesmos).
 
-Primeiro plugin: [painel-jarvis](https://github.com/inematds/painel-jarvis) ê¢â¬â "o que falhou hoje?" responde com o
-estado real da mêÂ¡quina, dos serviêÂ§os, das rotinas e dos sites (`pip install git+https://github.com/inematds/painel-jarvis`).
+Primeiro plugin: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis) ê¢â¬â "o que falhou hoje?" responde com o
+estado real da mêÂ¡quina, dos serviêÂ§os, das rotinas e dos sites (`pip install git+https://github.com/linnoff88-dev/painel-jarvis`).
 
 ## O processo, do inêÂ­cio ao fim
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar | `cd ~ && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2` | vocêÂª |
+| 1 | Baixar | `cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2` | vocêÂª |
 | 2 | Ver funcionando sem nada instalado | `python3 -m intelecto demo` | ê¢Å¡â¢ê¯Â¸Â script |
 | 3 | Instalar o cêÂ©rebro local | [ollama.com](https://ollama.com) ê¢â â `ollama pull qwen3.6:35b-a3b` (ou um modelo menor, ver o guia) | vocêÂª |
 | 4 | Configurar | `python3 -m intelecto configurar` | vocêÂª |
@@ -132,14 +132,14 @@ estado real da mêÂ¡quina, dos serviêÂ§os, das rotinas e dos sites (`pi
 | 6 | Conferir | `python3 -m intelecto verificar` ê¢â â `tudo certo` | ê¢Å¡â¢ê¯Â¸Â script |
 | 7 | Conversar | `python3 -m intelecto` | vocêÂª |
 | 8 | Telegram (opcional) | @BotFather ê¢â â `python3 -m intelecto cofre guardar telegram` ê¢â â `/id` no bot ê¢â â seu id no `configurar` ê¢â â `python3 -m intelecto telegram` | vocêÂª |
-| 9 | Ligar sozinho (opcional) | `servico/intelecto-telegram.service` (Linux) ou `servico/club.inema.intelecto.plist` (macOS) | ê¢Å¡â¢ê¯Â¸Â serviêÂ§o |
+| 9 | Ligar sozinho (opcional) | `servico/intelecto-telegram.service` (Linux) ou `servico/club.ARCKHÉ.intelecto.plist` (macOS) | ê¢Å¡â¢ê¯Â¸Â serviêÂ§o |
 | 10 | Rodar comandos na caixa (opcional) | `configurar` ê¢â â executor `caixa` (precisa de Docker) | vocêÂª |
 | 11 | Provar que estêÂ¡ tudo certo | `python3 -m pytest -q` ê¢â â `116 passed` | ê¢Å¡â¢ê¯Â¸Â testes |
 | 12 | Proteger o projeto com a caixa-do-agente | ver [Como a caixa-do-agente melhora o seu projeto](#como-a-caixa-do-agente-melhora-o-seu-projeto) | vocêÂª |
 | 13 | Ver os recursos avanêÂ§ados | `python3 -m intelecto avancado` | ê¢Å¡â¢ê¯Â¸Â script |
 | 13b | Medir o seu assistente (e comparar cêÂ©rebros) | `python3 -m intelecto avaliar` ê¢â â `--comparar` | ê¢Å¡â¢ê¯Â¸Â script |
-| 13c | Ligar um plugin (ex.: painel da mêÂ¡quina) | `pip install git+https://github.com/inematds/painel-jarvis` ê¢â â `INTELECTO_PLUGINS=painel python3 -m intelecto` | vocêÂª |
-| 14 | Ir alêÂ©m: escolher ingredientes e gerar o `meu-assistente.md` | [mercearia](https://inematds.github.io/intelecto-v2/guia/mercearia/) ou `exemplos/*.md` ê¢â â entregar ao Claude Code/Codex na pasta | vocêÂª + ê°Å¸Â¤â agente |
+| 13c | Ligar um plugin (ex.: painel da mêÂ¡quina) | `pip install git+https://github.com/linnoff88-dev/painel-jarvis` ê¢â â `INTELECTO_PLUGINS=painel python3 -m intelecto` | vocêÂª |
+| 14 | Ir alêÂ©m: escolher ingredientes e gerar o `meu-assistente.md` | [mercearia](https://linnoff88-dev.github.io/arckhe-/guia/mercearia/) ou `exemplos/*.md` ê¢â â entregar ao Claude Code/Codex na pasta | vocêÂª + ê°Å¸Â¤â agente |
 
 ## Comandos
 
@@ -172,7 +172,7 @@ Tudo do assistente fica em `~/.intelecto2/` (troque com `INTELECTO_HOME`): `conf
 ## Como a caixa-do-agente melhora o seu projeto
 
 O INTELECTO protege **o que o assistente faz** (trava, aprovaêÂ§êÂ£o, caixa por comando). A
-[caixa-do-agente](https://inematds.github.io/caixa-do-agente/guia/) protege **o projeto enquanto vocêÂª ou outro agente
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-/guia/) protege **o projeto enquanto vocêÂª ou outro agente
 mexe nele** (Claude Code, Codex): roda tudo numa cêÂ³pia sem senhas e sem internet, e vocêÂª sêÂ³ aplica o que aprovar.
 
 ```bash
@@ -189,14 +189,14 @@ dentro da caixa êÂ© pulado) e `0 arquivo(s) mudaram`. Os nêÂºmeros do 
 
 ## VersêÂµes
 
-- **v2.3**: plugins pelo entry point `intelecto.plugins` (sêÂ³ os que vocêÂª liga; nunca substituem ferramenta de fêÂ¡brica). Primeiro: [painel-jarvis](https://github.com/inematds/painel-jarvis).
+- **v2.3**: plugins pelo entry point `intelecto.plugins` (sêÂ³ os que vocêÂª liga; nunca substituem ferramenta de fêÂ¡brica). Primeiro: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis).
 - **v2.2**: mediêÂ§êÂ£o (`python3 -m intelecto avaliar`): acerto, tempo, rodadas e tokens por cêÂ©rebro, com `--comparar`.
 - **v2.1**: recursos avanêÂ§ados em `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md)).
 - **v2 (este repo)**: cêÂ³digo completo e testado, sem dependêÂªncias, Linux e macOS, caixa por comando.
-- **v1**: [inematds/intelecto](https://github.com/inematds/intelecto) (a mercearia de frameworks e o plano) e o curso
-  [intelecto-curso](https://inematds.github.io/intelecto-curso/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
+- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (a mercearia de frameworks e o plano) e o curso
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
 
-LicenêÂ§a MIT êÂ· [inema.club](https://inema.club)
+LicenêÂ§a MIT êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ---
 

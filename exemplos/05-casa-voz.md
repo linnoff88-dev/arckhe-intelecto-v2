@@ -1,6 +1,6 @@
 # Meu assistente — lista de ingredientes (base: INTELECTO v2)
 
-> Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/inematds/intelecto-v2 (clonado em `~/intelecto-v2`).
+> Para o Claude Code ou o Codex: construa **em cima** do repositório https://github.com/linnoff88-dev/intelecto-v2 (clonado em `~/intelecto-v2`).
 > Ele já roda (terminal e Telegram, Ollama/OpenRouter, memória, trava, aprovaçêo, cofre e caixa) e tem testes automáticos.
 > Leia `README.md` e `CLAUDE.md` do repositório antes de começar.
 
@@ -8,7 +8,7 @@
 
 1. `cd ~/intelecto-v2` e copie este arquivo para lá.
 2. Abra o agente na pasta e peça: "Leia meu-assistente.md e implemente os ingredientes marcados como a acrescentar e parcial, um de cada vez, seguindo as Regras para o agente."
-3. Mais seguro: rode o agente dentro da caixa-do-agente (https://inematds.github.io/caixa-do-agente/guia/) e aplique só o patch revisado.
+3. Mais seguro: rode o agente dentro da caixa-do-agente (https://linnoff88-dev.github.io/arckhe-/guia/) e aplique só o patch revisado.
 
 **Total: 12 ingredientes** · ✅ já existem no v2: 2 · 🟡 parciais: 0 · ➕ a acrescentar: 10
 
@@ -167,4 +167,4 @@ Onde encaixa no v2: peças 7 e 8 · Trava, cofre e caixa (`intelecto/seguranca/`
 
 ---
 
-*Gerado pela Mercearia do INTELECTO v2 — https://inematds.github.io/intelecto-v2/guia/mercearia/*
+*Gerado pela Mercearia do INTELECTO v2 — https://linnoff88-dev.github.io/arckhe-/guia/mercearia/*

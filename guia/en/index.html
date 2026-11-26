@@ -9,9 +9,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INTELECTO v2 — Your own Jarvis, who remembers you and won’t touch what it shouldn’t</title>
 <meta name="description" content="Free personal AI assistant in pure Python: runs on your computer, thinks with local AI (Ollama), remembers you, talks through the terminal and Telegram, and only does anything risky after you approve it. With command guardrails, a vault, and an offline sandbox.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/intelecto-v2/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/intelecto-v2/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/intelecto-v2/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -43,8 +43,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -261,9 +261,9 @@
   <a class="brand" href="#top"><span class="emoji">🧠</span> INTELECTO v2</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#problema">Why</a>
@@ -277,7 +277,7 @@
     <a class="sec" href="#caixa">Sandbox</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/intelecto-v2" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/intelecto-v2" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -290,7 +290,7 @@
       <p class="lead">Ready-made assistants store your life on someone else’s server, while agents that control your computer can read your passwords and delete files. INTELECTO v2 is free, runs on your machine, thinks with free local AI, remembers what you’ve told it, and only does anything risky after you approve it.</p>
       <div class="cta">
         <a class="btn" href="#problema">Understand it in 5 minutes</a>
-        <a class="btn ghost" href="https://github.com/inematds/intelecto-v2" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/intelecto-v2" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="INTELECTO v2 — Your safe Jarvis: remembers you, runs on your computer, and only does what you approve"></figure>
@@ -344,7 +344,7 @@
   </div>
   <p>See all six in action on your computer, without internet or an installed AI, in the folder where you downloaded the project (the same one from <code>git clone</code>):</p>
   <pre><span class="k">git pull &amp;&amp; python3 -m intelecto avancado</span></pre>
-  <p>For programmers: the technical list of how to connect each one is in <a href="https://github.com/inematds/intelecto-v2/blob/main/docs/RECURSOS-AVANCADOS.md" target="_blank" rel="noopener">docs/RECURSOS-AVANCADOS.md</a> (in Portuguese). That adds 35 tests (105 in total).</p>
+  <p>For programmers: the technical list of how to connect each one is in <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/docs/RECURSOS-AVANCADOS.md" target="_blank" rel="noopener">docs/RECURSOS-AVANCADOS.md</a> (in Portuguese). That adds 35 tests (105 in total).</p>
 </div></section>
 
 <section id="decide"><div class="wrap">
@@ -401,11 +401,11 @@
   <p style="margin:22px 0 10px"><a class="btn" href="../mercearia/en/">Open the grocery store</a></p>
   <h3 style="margin-top:26px">5 ready-made examples</h3>
   <div class="ex">
-    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-1.jpg" alt="Diagram: personal Jarvis on Telegram" loading="lazy"></a><figcaption><strong>Personal Jarvis on Telegram</strong>: memory, calendar and reminders, email, vault, asks for your OK. <a href="https://github.com/inematds/intelecto-v2/blob/main/exemplos/01-jarvis-telegram.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
-    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-2.jpg" alt="Diagram: small business assistant" loading="lazy"></a><figcaption><strong>Small business assistant</strong>: WhatsApp, answers using your documents, blocks malicious messages. <a href="https://github.com/inematds/intelecto-v2/blob/main/exemplos/02-atendente-negocio.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
-    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-3.jpg" alt="Diagram: secure programmer" loading="lazy"></a><figcaption><strong>Secure programmer</strong>: Git and GitHub, offline sandbox, tests before saying it's ready. <a href="https://github.com/inematds/intelecto-v2/blob/main/exemplos/03-programador-seguro.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
-    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-4.jpg" alt="Diagram: 100% local and private" loading="lazy"></a><figcaption><strong>100% local and private</strong>: AI and voice on your PC, private search, your notes, nothing leaves the machine. <a href="https://github.com/inematds/intelecto-v2/blob/main/exemplos/04-local-privado.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
-    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-5.jpg" alt="Diagram: voice-controlled smart home" loading="lazy"></a><figcaption><strong>Voice-controlled smart home</strong>: wake word, lights, sound, cameras and routines. <a href="https://github.com/inematds/intelecto-v2/blob/main/exemplos/05-casa-voz.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
+    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-1.jpg" alt="Diagram: personal Jarvis on Telegram" loading="lazy"></a><figcaption><strong>Personal Jarvis on Telegram</strong>: memory, calendar and reminders, email, vault, asks for your OK. <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/01-jarvis-telegram.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
+    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-2.jpg" alt="Diagram: small business assistant" loading="lazy"></a><figcaption><strong>Small business assistant</strong>: WhatsApp, answers using your documents, blocks malicious messages. <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/02-atendente-negocio.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
+    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-3.jpg" alt="Diagram: secure programmer" loading="lazy"></a><figcaption><strong>Secure programmer</strong>: Git and GitHub, offline sandbox, tests before saying it's ready. <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/03-programador-seguro.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
+    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-4.jpg" alt="Diagram: 100% local and private" loading="lazy"></a><figcaption><strong>100% local and private</strong>: AI and voice on your PC, private search, your notes, nothing leaves the machine. <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/04-local-privado.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
+    <figure><a href="../mercearia/en/#exemplos"><img src="../mercearia/img/exemplo-5.jpg" alt="Diagram: voice-controlled smart home" loading="lazy"></a><figcaption><strong>Voice-controlled smart home</strong>: wake word, lights, sound, cameras and routines. <a href="https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/05-casa-voz.md" target="_blank" rel="noopener">view the .md</a></figcaption></figure>
   </div>
   <p class="sub" style="margin-top:14px">Items marked ➕ don't exist in INTELECTO yet: the agent builds them by following the file. Check whatever it builds with the tests before using it.</p>
 </div></section>
@@ -475,7 +475,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download it and see it work</h3>
     <p>The demo uses a mock brain: it runs without internet or a model.</p>
-<pre><span class="k">cd ~ &amp;&amp; git clone https://github.com/inematds/intelecto-v2 &amp;&amp; cd intelecto-v2</span>
+<pre><span class="k">cd ~ &amp;&amp; git clone https://github.com/linnoff88-dev/intelecto-v2 &amp;&amp; cd intelecto-v2</span>
 <span class="k">python3 -m intelecto demo</span></pre>
   </div></div>
 
@@ -520,7 +520,7 @@
 <span class="k">mkdir -p ~/.config/systemd/user</span>
 <span class="k">cp servico/intelecto-telegram.service ~/.config/systemd/user/</span>
 <span class="k">systemctl --user daemon-reload &amp;&amp; systemctl --user enable --now intelecto-telegram</span>
-<span class="c"># macOS: replace SEU_USUARIO in servico/club.inema.intelecto.plist and copy it to ~/Library/LaunchAgents/</span></pre>
+<span class="c"># macOS: replace SEU_USUARIO in servico/club.ARCKHÉ.intelecto.plist and copy it to ~/Library/LaunchAgents/</span></pre>
   </div></div>
 
   <div class="step"><div class="b">7</div><div>
@@ -571,7 +571,7 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
     <tr><td>Isolation</td><td>Promised in the course</td><td>Sandbox per command (Docker without network)</td></tr>
     <tr><td>Platform</td><td>macOS only</td><td>Tested on Linux; macOS in the code</td></tr>
   </table></div>
-  <p>The <a href="https://inematds.github.io/intelecto/" target="_blank" rel="noopener">v1</a> and the <a href="https://inematds.github.io/intelecto-curso/" target="_blank" rel="noopener">v1 course</a> are still online. Its method still holds: choose ingredients from the framework grocery store and give the brief to Claude Code or Codex to build an assistant your way.</p>
+  <p>The <a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">v1</a> and the <a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">v1 course</a> are still online. Its method still holds: choose ingredients from the framework grocery store and give the brief to Claude Code or Codex to build an assistant your way.</p>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -586,7 +586,7 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
 <section id="caixa"><div class="wrap">
   <span class="chip">Final section</span>
   <h2>How <span class="amb">caixa-do-agente</span> makes your project safer</h2>
-  <p class="sub">INTELECTO protects what the assistant does. <a href="https://inematds.github.io/caixa-do-agente/guia/" target="_blank" rel="noopener">caixa-do-agente</a> protects your project while you, Claude Code, or Codex work on it.</p>
+  <p class="sub">INTELECTO protects what the assistant does. <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">caixa-do-agente</a> protects your project while you, Claude Code, or Codex work on it.</p>
 
   <h3>In plain language: a closed room</h3>
   <p>When you let an AI agent work on your computer by itself, it can access your passwords (<code>.env</code>, keys), the internet, and your real files. caixa-do-agente does the work in a closed room, in 3 steps:</p>
@@ -611,16 +611,16 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
 <span class="k">~/caixa-do-agente/caixa.sh ~/intelecto-v2 --imagem intelecto-v2-testes -- python3 -m pytest -q -p no:cacheprovider</span>
 <span class="c"># 3. the score (read-only; changes nothing)</span>
 <span class="k">python3 ~/caixa-do-agente/auditar.py ~/intelecto-v2</span></pre>
-  <p>To get the sandbox: <code>git clone https://github.com/inematds/caixa-do-agente ~/caixa-do-agente</code> (requires Docker and Python 3).</p>
-  <a class="caso-cta" href="https://inematds.github.io/caixa-do-agente/guia/" target="_blank" rel="noopener"><b>Open the caixa-do-agente guide →</b><span>A closed room for your agent, plus a score from 0 to 10 for your protection.</span></a>
+  <p>To get the sandbox: <code>git clone https://github.com/linnoff88-dev/caixa-do-agente ~/caixa-do-agente</code> (requires Docker and Python 3).</p>
+  <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener"><b>Open the caixa-do-agente guide →</b><span>A closed room for your agent, plus a score from 0 to 10 for your protection.</span></a>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">no dependencies</div><div class="pill">Ollama</div><div class="pill">Telegram</div><div class="pill">Docker optional</div>
     <p style="margin-top:18px">INTELECTO v2 · personal AI assistant · MIT ·
-      <a href="https://github.com/inematds/intelecto-v2">inematds/intelecto-v2</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/intelecto-v2">linnoff88-dev/intelecto-v2</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

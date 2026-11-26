@@ -240,7 +240,7 @@
 </head>
 <body>
 
-<div class="v2bar"><span class="v2lang"><a href="../" lang="pt-BR">PT</a>·<a href="../en/" lang="en">EN</a>·<a href="./" aria-current="page" lang="es">ES</a></span><a href="../../es/">← INTELECTO v2 · guía</a><span>Almacén: elige los ingredientes, descarga tu <code>meu-assistente.md</code> y entrégaselo a Claude Code o Codex dentro de la carpeta de intelecto-v2.</span><a href="https://inema.club" target="_blank" rel="noopener" style="color:#38bdf8;margin-left:auto">INEMA.CLUB</a></div>
+<div class="v2bar"><span class="v2lang"><a href="../" lang="pt-BR">PT</a>·<a href="../en/" lang="en">EN</a>·<a href="./" aria-current="page" lang="es">ES</a></span><a href="../../es/">← INTELECTO v2 · guía</a><span>Almacén: elige los ingredientes, descarga tu <code>meu-assistente.md</code> y entrégaselo a Claude Code o Codex dentro de la carpeta de intelecto-v2.</span><a href="https://ARCKHÉ AI" target="_blank" rel="noopener" style="color:#38bdf8;margin-left:auto">ARCKHÉ AI</a></div>
 
 
 <!-- HERO -->
@@ -270,7 +270,7 @@
 Lee meu-assistente.md e implementa los ingredientes marcados como "por agregar" y "parcial",
 de uno en uno, siguiendo las "Reglas para el agente" del final del archivo.
 Ejecuta python3 -m pytest -q después de cada uno y muéstrame el resultado.</pre>
-  <p style="color:var(--text-dim)">Más seguro: ejecuta el agente dentro de la <a href="https://inematds.github.io/caixa-do-agente/guia/es/" target="_blank" rel="noopener">caixa-do-agente</a> y aplica solo el patch que revisaste (<code>patch -p1</code>).</p>
+  <p style="color:var(--text-dim)">Más seguro: ejecuta el agente dentro de la <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/" target="_blank" rel="noopener">caixa-do-agente</a> y aplica solo el patch que revisaste (<code>patch -p1</code>).</p>
 </section>
 
 <!-- EXEMPLOS (v2) -->
@@ -2191,10 +2191,10 @@ function v2md(itens, titulo){
   itens.forEach(it=>{(grupos[it.category]=grupos[it.category]||[]).push(it); const s=(V2[it.name]||['novo'])[0]; if(s==='tem')tem++; else if(s==='parcial')parc++; else novo++;});
   let md='# Mi asistente — lista de ingredientes (base: INTELECTO v2)\n\n';
   if(titulo) md+='Ejemplo listo: **'+titulo+'**\n\n';
-  md+='> Para Claude Code o Codex: construye **encima** del repositorio https://github.com/inematds/intelecto-v2 (clonado en `~/intelecto-v2`).\n';
+  md+='> Para Claude Code o Codex: construye **encima** del repositorio https://github.com/linnoff88-dev/intelecto-v2 (clonado en `~/intelecto-v2`).\n';
   md+='> Ya funciona (terminal y Telegram, Ollama/OpenRouter, memoria, bloqueo, aprobación, bóveda y caja) y tiene pruebas automáticas.\n';
   md+='> Lee `README.md` y `CLAUDE.md` del repositorio antes de empezar.\n\n';
-  md+='## Cómo usar este archivo\n\n1. `cd ~/intelecto-v2` y copia este archivo allí.\n2. Abre el agente en la carpeta y pídele: "Lee meu-assistente.md e implementa los ingredientes marcados como por agregar y parcial, uno a la vez, siguiendo las Reglas para el agente."\n3. Más seguro: ejecuta el agente dentro de caixa-do-agente (https://inematds.github.io/caixa-do-agente/guia/es/) y aplica solo el parche revisado.\n\n';
+  md+='## Cómo usar este archivo\n\n1. `cd ~/intelecto-v2` y copia este archivo allí.\n2. Abre el agente en la carpeta y pídele: "Lee meu-assistente.md e implementa los ingredientes marcados como por agregar y parcial, uno a la vez, siguiendo las Reglas para el agente."\n3. Más seguro: ejecuta el agente dentro de caixa-do-agente (https://linnoff88-dev.github.io/arckhe-/guia/es/) y aplica solo el parche revisado.\n\n';
   md+='**Total: '+itens.length+' ingredientes** · ✅ ya existen en v2: '+tem+' · 🟡 parciales: '+parc+' · ➕ por agregar: '+novo+'\n\n---\n\n';
   Object.keys(grupos).forEach(cat=>{
     md+='## '+cat+'\n\n';
@@ -2220,7 +2220,7 @@ function v2md(itens, titulo){
   md+='6. Las pruebas nunca llaman a una API real: usa `ServidorFalso` de `tests/conftest.py`.\n';
   md+='7. ¿Cambió la forma de usarlo? Actualiza la tabla "O processo, do início ao fim" del README en el mismo commit.\n';
   md+='8. Di "listo" solo cuando tengas a mano el resultado de las pruebas; di qué no se probó en vivo.\n\n';
-  md+='---\n\n*Generado por el Almacén del INTELECTO v2 — https://inematds.github.io/intelecto-v2/guia/mercearia/es/*\n';
+  md+='---\n\n*Generado por el Almacén del INTELECTO v2 — https://linnoff88-dev.github.io/arckhe-/guia/mercearia/es/*\n';
   return md;
 }
 exportCart = function(){
