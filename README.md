@@ -1,6 +1,6 @@
 # INTELECTO v2
 
-[![INTELECTO v2 — Seu Jarvis seguro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/)
+[![INTELECTO v2 — Seu Jarvis seguro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -179,7 +179,7 @@ Tudo do assistente fica em `~/.intelecto2/` (troque com `INTELECTO_HOME`): `conf
 ## Como a caixa-do-agente melhora o seu projeto
 
 O INTELECTO protege **o que o assistente faz** (trava, aprovação, caixa por comando). A
-[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/) protege **o projeto enquanto você ou outro agente
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html) protege **o projeto enquanto você ou outro agente
 mexe nele** (Claude Code, Codex): roda tudo numa cópia sem senhas e sem internet, e você só aplica o que aprovar.
 
 ```bash
@@ -204,4 +204,4 @@ dentro da caixa é pulado) e `0 arquivo(s) mudaram`. Os números do auditor est�
 - **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (a mercearia de frameworks e o plano) e o curso
   [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/intelecto-curso/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
 
-Licença MIT · [https://linnoff88-dev.github.io/arckhe-intelecto-v2](https://linnoff88-dev.github.io/arckhe-intelecto-v2)
+Licença MIT · [https://linnoff88-dev.github.io/arckhe-intelecto-v2](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html)
