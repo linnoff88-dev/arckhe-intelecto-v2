@@ -1,6 +1,6 @@
 # INTELECTO v2
 
-[![INTELECTO v2 — Tu Jarvis seguro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![INTELECTO v2 — Tu Jarvis seguro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
@@ -14,16 +14,16 @@ Python puro: **ningún paquete que instalar**, 1.500 líneas que puedes leer en 
 
 ## 🎓 Curso gratis
 
-**Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente** (9 clases, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-/es/**
+**Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente** (9 clases, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/es/**
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/es/**
 
 ## En 1 minuto
 
 ```bash
-cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2
+cd ~ && git clone https://github.com/linnoff88-dev/arckhe-intelecto-v2 && cd intelecto-v2
 python3 -m intelecto demo          # demostración completa, sin internet y sin modelo
 python3 -m intelecto configurar    # elige nombre, personalidad, cerebro y dónde ejecutar comandos
 python3 -m intelecto               # conversa en la terminal
@@ -44,7 +44,7 @@ python3 -m intelecto               # conversa en la terminal
 
 ## Arma el tuyo: el almacén y 5 ejemplos listos
 
-INTELECTO v2 es la base que ya funciona. Para ir más allá, el **almacén** (https://linnoff88-dev.github.io/arckhe-/guia/mercearia/es/)
+INTELECTO v2 es la base que ya funciona. Para ir más allá, el **almacén** (https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/mercearia/es/)
 tiene 144 ingredientes de 12 proyectos de agentes. Tú eliges, ella genera **`meu-assistente.md`**, y Claude Code o
 Codex construye sobre INTELECTO. Cada elemento está marcado: ✅ ya existe en v2 (con el archivo), 🟡 parcial, ➕ por agregar
 (con la pieza donde encaja), y el archivo termina con las reglas para el agente (un elemento a la vez, con prueba).
@@ -113,7 +113,7 @@ estado real de la máquina, los servicios, las rutinas y los sitios (`pip instal
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar | `cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2` | tú |
+| 1 | Descargar | `cd ~ && git clone https://github.com/linnoff88-dev/arckhe-intelecto-v2 && cd intelecto-v2` | tú |
 | 2 | Ver cómo funciona sin instalar nada | `python3 -m intelecto demo` | ⚙️ script |
 | 3 | Instalar el cerebro local | [ollama.com](https://ollama.com) → `ollama pull qwen3.6:35b-a3b` (o un modelo más pequeño; consulta la guía) | tú |
 | 4 | Configurar | `python3 -m intelecto configurar` | tú |
@@ -160,7 +160,7 @@ Todo lo del asistente queda en `~/.intelecto2/` (cámbialo con `INTELECTO_HOME`)
 ## Cómo caixa-do-agente mejora tu proyecto
 
 INTELECTO protege **lo que hace el asistente** (bloqueo, aprobación, caja por comando). La
-[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-/guia/) protege **el proyecto mientras tú u otro agente
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/) protege **el proyecto mientras tú u otro agente
 trabajan en él** (Claude Code, Codex): ejecuta todo en una copia sin contraseñas y sin internet, y tú solo aplicas lo que apruebas.
 
 ```bash
@@ -181,6 +181,6 @@ Resultado real en esta máquina: `.env` quedó fuera de la copia, `67 passed, 1 
 - **v2.1**: recursos avanzados en `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md), en portugués).
 - **v2 (este repo)**: código completo y probado, sin dependencias, Linux y macOS, caja por comando.
 - **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (la tienda de frameworks y el plan) y el curso
-  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-/) siguen disponibles. Qué cambió: [docs/v1-para-v2.md](docs/v1-para-v2.md) (en portugués).
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/) siguen disponibles. Qué cambió: [docs/v1-para-v2.md](docs/v1-para-v2.md) (en portugués).
 
 Licencia MIT · [ARCKHÉ AI](https://ARCKHÉ AI)

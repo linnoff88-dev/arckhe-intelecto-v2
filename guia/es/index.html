@@ -5,25 +5,26 @@
      hrefs do seletor ../ e ../es/ (ou ../en/), e imagens assets/ -> ../assets/. -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INTELECTO v2 — Tu propio Jarvis, que te recuerda y no toca lo que no debe</title>
 <meta name="description" content="Asistente personal de IA gratis en Python puro: funciona en tu computadora, piensa con IA local (Ollama), te recuerda, habla por la terminal y por Telegram, y solo hace lo peligroso después de que lo apruebes. Con bloqueo de comandos, bóveda y caja sin internet.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
@@ -94,7 +95,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -276,7 +277,7 @@
     <a class="sec" href="#caixa">Caja</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/intelecto-v2" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-intelecto-v2" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -289,17 +290,17 @@
       <p class="lead">Los asistentes listos guardan tu vida en el servidor de alguien, y los agentes que usan la computadora pueden leer tus contraseñas y borrar archivos. INTELECTO v2 es gratis, funciona en tu máquina, piensa con una IA local gratuita, recuerda lo que le contaste y solo hace lo peligroso después de que lo apruebes.</p>
       <div class="cta">
         <a class="btn" href="#problema">Entiéndelo en 5 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/intelecto-v2" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-intelecto-v2" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="INTELECTO v2 — Tu Jarvis seguro: te recuerda, funciona en tu computadora y solo hace lo que apruebas"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="INTELECTO v2 — Tu Jarvis seguro: te recuerda, funciona en tu computadora y solo hace lo que apruebas"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
   <p>Quieres un asistente de IA solo para ti, que recuerde tus cosas, pero no quieres entregar tus datos ni dejar una IA suelta en la computadora. <strong>INTELECTO v2</strong> es un asistente personal gratis que instalas en tu computadora y con el que conversas por la terminal o por Telegram. Piensa con una IA que funciona en tu máquina (Ollama, sin costo) o en la nube, guarda recuerdos, solo accede a una carpeta de trabajo y pide tu aprobación antes de ejecutar cualquier comando que no sea solo de lectura. Necesitas Python 3.10 o más reciente; no hace falta nada más.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="INTELECTO v2: habla por la terminal y por Telegram, piensa con IA local gratis, recuerda lo que le contaste, pide aprobación antes de hacer algo peligroso, guarda contraseñas cifradas y ejecuta comandos en una caja sin internet" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="INTELECTO v2: habla por la terminal y por Telegram, piensa con IA local gratis, recuerda lo que le contaste, pide aprobación antes de hacer algo peligroso, guarda contraseñas cifradas y ejecuta comandos en una caja sin internet" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="problema"><div class="wrap">
@@ -474,7 +475,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descárgalo y mira cómo funciona</h3>
     <p>La demostración usa un cerebro ficticio: funciona sin internet y sin modelo.</p>
-<pre><span class="k">cd ~ &amp;&amp; git clone https://github.com/linnoff88-dev/intelecto-v2 &amp;&amp; cd intelecto-v2</span>
+<pre><span class="k">cd ~ &amp;&amp; git clone https://github.com/linnoff88-dev/arckhe-intelecto-v2 &amp;&amp; cd intelecto-v2</span>
 <span class="k">python3 -m intelecto demo</span></pre>
   </div></div>
 
@@ -570,7 +571,7 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
     <tr><td>Aislamiento</td><td>prometido en el curso</td><td>caja por comando (Docker sin red)</td></tr>
     <tr><td>Plataforma</td><td>solo macOS</td><td>probado en Linux; macOS está en el código</td></tr>
   </table></div>
-  <p>La <a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">v1</a> y el <a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">curso de la v1</a> siguen disponibles. Su método sigue vigente: elegir los ingredientes en la tienda de frameworks y darle el resumen a Claude Code o Codex para armar un asistente a tu manera.</p>
+  <p>La <a href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/" target="_blank" rel="noopener">v1</a> y el <a href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/" target="_blank" rel="noopener">curso de la v1</a> siguen disponibles. Su método sigue vigente: elegir los ingredientes en la tienda de frameworks y darle el resumen a Claude Code o Codex para armar un asistente a tu manera.</p>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -585,7 +586,7 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
 <section id="caixa"><div class="wrap">
   <span class="chip">Parte final</span>
   <h2>Cómo la <span class="amb">caixa-do-agente</span> mejora tu proyecto</h2>
-  <p class="sub">INTELECTO protege lo que hace el asistente. La <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">caixa-do-agente</a> protege el proyecto mientras tú, Claude Code o Codex trabajan en él.</p>
+  <p class="sub">INTELECTO protege lo que hace el asistente. La <a href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/" target="_blank" rel="noopener">caixa-do-agente</a> protege el proyecto mientras tú, Claude Code o Codex trabajan en él.</p>
 
   <h3>En palabras simples: una habitación cerrada</h3>
   <p>Cuando dejas que un agente de IA use la computadora por su cuenta, puede acceder a tus contraseñas (<code>.env</code>, claves), internet y tus archivos reales. A caixa-do-agente hace el trabajo en una habitación cerrada, en 3 pasos:</p>
@@ -611,14 +612,14 @@ intelecto> Feito. Resultado de ler_arquivo: fora da pasta de trabalho</pre>
 <span class="c"># 3. la calificación (solo lee, no cambia nada)</span>
 <span class="k">python3 ~/caixa-do-agente/auditar.py ~/intelecto-v2</span></pre>
   <p>Para tener la caja: <code>git clone https://github.com/linnoff88-dev/caixa-do-agente ~/caixa-do-agente</code> (necesitas Docker y Python 3).</p>
-  <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener"><b>Abrir la guía de caixa-do-agente →</b><span>Una habitación cerrada para tu agente, más una calificación del 0 al 10 sobre tu protección.</span></a>
+  <a class="caso-cta" href="https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/" target="_blank" rel="noopener"><b>Abrir la guía de caixa-do-agente →</b><span>Una habitación cerrada para tu agente, más una calificación del 0 al 10 sobre tu protección.</span></a>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">sin dependencias</div><div class="pill">Ollama</div><div class="pill">Telegram</div><div class="pill">Docker opcional</div>
     <p style="margin-top:18px">INTELECTO v2 · asistente personal de IA · MIT ·
-      <a href="https://github.com/linnoff88-dev/intelecto-v2">linnoff88-dev/intelecto-v2</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-intelecto-v2">linnoff88-dev/intelecto-v2</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

@@ -9,7 +9,7 @@ python3 -m intelecto avancado
 
 **Estado honesto:** sêo peças prontas e testadas, mas **ainda nêo estêo ligadas** à conversa nem ao Telegram.
 O assistente do dia a dia continua o mesmo da v2.0. Ligar cada uma é um passo separado (lista no fim), feito um por vez,
-com teste, como manda a [mercearia](https://linnoff88-dev.github.io/arckhe-/guia/mercearia/).
+com teste, como manda a [mercearia](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/mercearia/).
 
 ## As peças
 
