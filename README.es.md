@@ -183,4 +183,4 @@ Resultado real en esta máquina: `.env` quedó fuera de la copia, `67 passed, 1 
 - **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (la tienda de frameworks y el plan) y el curso
   [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/) siguen disponibles. Qué cambió: [docs/v1-para-v2.md](docs/v1-para-v2.md) (en portugués).
 
-Licencia MIT · [ARCKHÉ AI](https://ARCKHÉ AI)
+Licencia MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

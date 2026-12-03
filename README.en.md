@@ -183,4 +183,4 @@ Actual result on this machine: `.env` stayed out of the copy, `67 passed, 1 skip
 - **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (the framework supermarket and the plan) and the
   [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/) course are still online. What changed: [docs/v1-para-v2.md](docs/v1-para-v2.md) (in Portuguese).
 
-MIT License · [ARCKHÉ AI](https://ARCKHÉ AI)
+MIT License · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
