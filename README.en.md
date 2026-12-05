@@ -1,6 +1,6 @@
 # INTELECTO v2
 
-[![INTELECTO v2 — Your safe Jarvis](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/en/)
+[![INTELECTO v2 — Your safe Jarvis](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Pure Python: **no packages to install**, 1,500 lines you can read in an afternoo
 
 ## 🎓 Free course
 
-**Your safe Jarvis: INTELECTO v2 and caixa-do-agente** (9 lessons, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/en/**
+**Your safe Jarvis: INTELECTO v2 and caixa-do-agente** (9 lessons, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/en/**
 
 ## 📖 User guide
 
@@ -106,8 +106,8 @@ New tools can come from another package without changing INTELECTO’s code. The
 `INTELECTO_PLUGINS=painel`. A plugin that isn’t enabled won’t load; a plugin that breaks becomes a warning and the assistant
 starts anyway; and a plugin **never** replaces a built-in tool (`rodar_comando` and the lock remain the same).
 
-First plugin: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis) — “what failed today?” returns the
-real status of the machine, services, routines, and sites (`pip install git+https://github.com/linnoff88-dev/painel-jarvis`).
+First plugin: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis) — “what failed today?” returns the
+real status of the machine, services, routines, and sites (`pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis`).
 
 ## The process, from start to finish
 
@@ -127,7 +127,7 @@ real status of the machine, services, routines, and sites (`pip install git+http
 | 12 | Protect the project with caixa-do-agente | see [How caixa-do-agente improves your project](#how-caixa-do-agente-improves-your-project) | you |
 | 13 | See the advanced features | `python3 -m intelecto avancado` | ⚙️ script |
 | 13b | Measure your assistant (and compare brains) | `python3 -m intelecto avaliar` → `--comparar` | ⚙️ script |
-| 13c | Enable a plugin (e.g., the machine dashboard) | `pip install git+https://github.com/linnoff88-dev/painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | you |
+| 13c | Enable a plugin (e.g., the machine dashboard) | `pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | you |
 
 ## Commands
 
@@ -176,11 +176,11 @@ Actual result on this machine: `.env` stayed out of the copy, `67 passed, 1 skip
 
 ## Versions
 
-- **v2.3**: plugins via the `intelecto.plugins` entry point (only the ones you enable; they never replace built-in tools). First: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis).
+- **v2.3**: plugins via the `intelecto.plugins` entry point (only the ones you enable; they never replace built-in tools). First: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis).
 - **v2.2**: measurement (`python3 -m intelecto avaliar`): accuracy, time, rounds, and tokens per brain, with `--comparar`.
 - **v2.1**: advanced features in `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md), in Portuguese).
 - **v2 (this repo)**: complete and tested code, no dependencies, Linux and macOS, per-command box.
-- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (the framework supermarket and the plan) and the
-  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/) course are still online. What changed: [docs/v1-para-v2.md](docs/v1-para-v2.md) (in Portuguese).
+- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/arckhe-intelecto) (the framework supermarket and the plan) and the
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/) course are still online. What changed: [docs/v1-para-v2.md](docs/v1-para-v2.md) (in Portuguese).
 
 MIT License · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

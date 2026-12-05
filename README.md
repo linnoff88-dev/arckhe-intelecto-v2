@@ -123,8 +123,8 @@ Ferramentas novas podem vir de outro pacote, sem mexer no código do INTELECTO. 
 `INTELECTO_PLUGINS=painel`. Plugin que não está ligado não carrega; plugin que quebra vira aviso e o assistente
 sobe igual; e um plugin **nunca** substitui uma ferramenta de fábrica (o `rodar_comando` e a trava continuam os mesmos).
 
-Primeiro plugin: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis) — "o que falhou hoje?" responde com o
-estado real da máquina, dos serviços, das rotinas e dos sites (`pip install git+https://github.com/linnoff88-dev/painel-jarvis`).
+Primeiro plugin: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis) — "o que falhou hoje?" responde com o
+estado real da máquina, dos serviços, das rotinas e dos sites (`pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis`).
 
 ## O processo, do início ao fim
 
@@ -144,7 +144,7 @@ estado real da máquina, dos serviços, das rotinas e dos sites (`pip install gi
 | 12 | Proteger o projeto com a caixa-do-agente | ver [Como a caixa-do-agente melhora o seu projeto](#como-a-caixa-do-agente-melhora-o-seu-projeto) | você |
 | 13 | Ver os recursos avançados | `python3 -m intelecto avancado` | ⚙️ script |
 | 13b | Medir o seu assistente (e comparar cérebros) | `python3 -m intelecto avaliar` → `--comparar` | ⚙️ script |
-| 13c | Ligar um plugin (ex.: painel da máquina) | `pip install git+https://github.com/linnoff88-dev/painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | você |
+| 13c | Ligar um plugin (ex.: painel da máquina) | `pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | você |
 | 14 | Ir além: escolher ingredientes e gerar o `meu-assistente.md` | [mercearia](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/mercearia/) ou `exemplos/*.md` → entregar ao Claude Code/Codex na pasta | você + 🤖 agente |
 
 ## Comandos
@@ -197,11 +197,11 @@ dentro da caixa é pulado) e `0 arquivo(s) mudaram`. Os números do auditor est�
 ## Versões
 
 - **v2.4**: cérebro pela assinatura: provedores `claude` (Claude Code) e `codex` (ChatGPT/Codex), sem chave de API e sem GPU.
-- **v2.3**: plugins pelo entry point `intelecto.plugins` (só os que você liga; nunca substituem ferramenta de fábrica). Primeiro: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis).
+- **v2.3**: plugins pelo entry point `intelecto.plugins` (só os que você liga; nunca substituem ferramenta de fábrica). Primeiro: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis).
 - **v2.2**: medição (`python3 -m intelecto avaliar`): acerto, tempo, rodadas e tokens por cérebro, com `--comparar`.
 - **v2.1**: recursos avançados em `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md)).
 - **v2 (este repo)**: código completo e testado, sem dependências, Linux e macOS, caixa por comando.
-- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (a mercearia de frameworks e o plano) e o curso
-  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/intelecto-curso/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
+- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/arckhe-intelecto) (a mercearia de frameworks e o plano) e o curso
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
 
 Licença MIT · [https://linnoff88-dev.github.io/arckhe-intelecto-v2](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html)

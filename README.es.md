@@ -1,6 +1,6 @@
 # INTELECTO v2
 
-[![INTELECTO v2 — Tu Jarvis seguro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/es/)
+[![INTELECTO v2 — Tu Jarvis seguro](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/)](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
@@ -14,7 +14,7 @@ Python puro: **ningún paquete que instalar**, 1.500 líneas que puedes leer en 
 
 ## 🎓 Curso gratis
 
-**Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente** (9 clases, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/es/**
+**Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente** (9 clases, PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-intelecto-v2/es/**
 
 ## 📖 Guía de uso
 
@@ -106,8 +106,8 @@ Las herramientas nuevas pueden venir de otro paquete, sin modificar el código d
 `INTELECTO_PLUGINS=painel`. Los plugins que no están activados no se cargan; si un plugin falla, aparece una advertencia y el asistente
 se inicia igual; y un plugin **nunca** sustituye una herramienta de fábrica (el `rodar_comando` y el bloqueo siguen siendo los mismos).
 
-Primer plugin: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis) — «¿qué falló hoy?» responde con el
-estado real de la máquina, los servicios, las rutinas y los sitios (`pip install git+https://github.com/linnoff88-dev/painel-jarvis`).
+Primer plugin: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis) — «¿qué falló hoy?» responde con el
+estado real de la máquina, los servicios, las rutinas y los sitios (`pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis`).
 
 ## El proceso, de principio a fin
 
@@ -127,7 +127,7 @@ estado real de la máquina, los servicios, las rutinas y los sitios (`pip instal
 | 12 | Proteger el proyecto con caixa-do-agente | ver [Cómo caixa-do-agente mejora tu proyecto](#cómo-caixa-do-agente-mejora-tu-proyecto) | tú |
 | 13 | Ver los recursos avanzados | `python3 -m intelecto avancado` | ⚙️ script |
 | 13b | Medir el asistente (y comparar cerebros) | `python3 -m intelecto avaliar` → `--comparar` | ⚙️ script |
-| 13c | Activar un plugin (p. ej., el panel de la máquina) | `pip install git+https://github.com/linnoff88-dev/painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | tú |
+| 13c | Activar un plugin (p. ej., el panel de la máquina) | `pip install git+https://github.com/linnoff88-dev/arckhe-painel-jarvis` → `INTELECTO_PLUGINS=painel python3 -m intelecto` | tú |
 
 ## Comandos
 
@@ -176,11 +176,11 @@ Resultado real en esta máquina: `.env` quedó fuera de la copia, `67 passed, 1 
 
 ## Versiones
 
-- **v2.3**: plugins mediante el punto de entrada `intelecto.plugins` (solo los que activas; nunca sustituyen una herramienta de fábrica). Primero: [painel-jarvis](https://github.com/linnoff88-dev/painel-jarvis).
+- **v2.3**: plugins mediante el punto de entrada `intelecto.plugins` (solo los que activas; nunca sustituyen una herramienta de fábrica). Primero: [painel-jarvis](https://github.com/linnoff88-dev/arckhe-painel-jarvis).
 - **v2.2**: medición (`python3 -m intelecto avaliar`): aciertos, tiempo, rondas y tokens por cerebro, con `--comparar`.
 - **v2.1**: recursos avanzados en `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md), en portugués).
 - **v2 (este repo)**: código completo y probado, sin dependencias, Linux y macOS, caja por comando.
-- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/intelecto) (la tienda de frameworks y el plan) y el curso
-  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/arckhe-/) siguen disponibles. Qué cambió: [docs/v1-para-v2.md](docs/v1-para-v2.md) (en portugués).
+- **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/arckhe-intelecto) (la tienda de frameworks y el plan) y el curso
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/) siguen disponibles. Qué cambió: [docs/v1-para-v2.md](docs/v1-para-v2.md) (en portugués).
 
 Licencia MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
