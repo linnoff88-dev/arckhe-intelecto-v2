@@ -202,6 +202,6 @@ dentro da caixa é pulado) e `0 arquivo(s) mudaram`. Os números do auditor est�
 - **v2.1**: recursos avançados em `intelecto/avancado/` ([docs/RECURSOS-AVANCADOS.md](docs/RECURSOS-AVANCADOS.md)).
 - **v2 (este repo)**: código completo e testado, sem dependências, Linux e macOS, caixa por comando.
 - **v1**: [linnoff88-dev/intelecto](https://github.com/linnoff88-dev/arckhe-intelecto) (a mercearia de frameworks e o plano) e o curso
-  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
+  [intelecto-curso](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/) continuam no ar. O que mudou: [docs/v1-para-v2.md](docs/v1-para-v2.md).
 
-Licença MIT · [https://linnoff88-dev.github.io/arckhe-intelecto-v2/](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html)
+Licença MIT · [https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/](https://linnoff88-dev.github.io/arckhe-intelecto-v2/guia/index.html)
